@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Computer Networks Quick Revision</title>
+<!-- seo:start (search engines, link previews and AI assistants; nothing here is shown on the page) -->
+<meta name="description" content="Interactive computer networks revision for SDE-1 to SDE-2: 14 topics on OSI layers, IP and routing, TCP, DNS, HTTPS, HTTP and debugging, 93 interview questions, flashcards and quizzes.">
+<meta name="author" content="Priyanshu Chouhan">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://priynshuchouhn.github.io/networks-quick-revision/">
+<meta name="theme-color" content="#1c4fd1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Revision guides by Priyanshu Chouhan">
+<meta property="og:title" content="Computer Networks Quick Revision">
+<meta property="og:description" content="Interactive computer networks revision for SDE-1 to SDE-2: 14 topics on OSI layers, IP and routing, TCP, DNS, HTTPS, HTTP and debugging, 93 interview questions, flashcards and quizzes.">
+<meta property="og:url" content="https://priynshuchouhn.github.io/networks-quick-revision/">
+<meta property="og:image" content="https://priynshuchouhn.github.io/networks-quick-revision/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Computer Networks Quick Revision: 14 topics, 93 interview Q&amp;As, 14 code samples">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Computer Networks Quick Revision">
+<meta name="twitter:description" content="Interactive computer networks revision for SDE-1 to SDE-2: 14 topics on OSI layers, IP and routing, TCP, DNS, HTTPS, HTTP and debugging, 93 interview questions, flashcards and quizzes.">
+<meta name="twitter:image" content="https://priynshuchouhn.github.io/networks-quick-revision/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["WebPage","LearningResource"],"@id":"https://priynshuchouhn.github.io/networks-quick-revision/#page","url":"https://priynshuchouhn.github.io/networks-quick-revision/","name":"Computer Networks Quick Revision","description":"Interactive computer networks revision for SDE-1 to SDE-2: 14 topics on OSI layers, IP and routing, TCP, DNS, HTTPS, HTTP and debugging, 93 interview questions, flashcards and quizzes.","inLanguage":"en","isAccessibleForFree":true,"learningResourceType":"Revision guide","educationalLevel":"Beginner to intermediate","audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":["Computer networks","TCP/IP","DNS","HTTPS","HTTP","Interview preparation"],"teaches":["OSI & TCP/IP Layers","Frames, MAC & Error Checks","IP, Subnets, NAT & DHCP","Routing: Finding the Way","TCP in Depth","Sliding Window & Lost Packets","Ports, Sockets & Connections","UDP, QUIC, WebSocket & SSE","DNS Step by Step","HTTPS & TLS","HTTP, Cookies & Versions","What Happens When You Type a URL","Network Attacks & Defences","Debug a Network Problem"],"author":{"@type":"Person","name":"Priyanshu Chouhan","url":"https://priynshuchouhn.github.io/"},"publisher":{"@type":"Person","name":"Priyanshu Chouhan","url":"https://priynshuchouhn.github.io/"},"dateModified":"2026-12-29","image":"https://priynshuchouhn.github.io/networks-quick-revision/og.png","mainEntity":{"@id":"https://priynshuchouhn.github.io/networks-quick-revision/#list"},"relatedLink":["https://priynshuchouhn.github.io/os-quick-revision/","https://priynshuchouhn.github.io/dbms-quick-revision/","https://priynshuchouhn.github.io/hr-quick-revision/","https://priynshuchouhn.github.io/microservices-quick-revision/","https://priynshuchouhn.github.io/testing-quick-revision/","https://priynshuchouhn.github.io/java-quick-revision/","https://priynshuchouhn.github.io/spring-boot-quick-revision/","https://priynshuchouhn.github.io/hld-quick-revision/","https://priynshuchouhn.github.io/lld-quick-revision/","https://priynshuchouhn.github.io/sql-quick-revision/","https://priynshuchouhn.github.io/dsa-quick-revision/"],"isPartOf":{"@type":"WebSite","@id":"https://priynshuchouhn.github.io/#site","url":"https://priynshuchouhn.github.io/","name":"Priyanshu Chouhan"}},{"@type":"ItemList","@id":"https://priynshuchouhn.github.io/networks-quick-revision/#list","name":"Topics","numberOfItems":14,"itemListElement":[{"@type":"ListItem","position":1,"name":"OSI & TCP/IP Layers","url":"https://priynshuchouhn.github.io/networks-quick-revision/#layers","description":"Seven layers in books, four in practice, and what each one adds."},{"@type":"ListItem","position":2,"name":"Frames, MAC & Error Checks","url":"https://priynshuchouhn.github.io/networks-quick-revision/#datalink","description":"How a switch learns, who may send, and how broken bits are found."},{"@type":"ListItem","position":3,"name":"IP, Subnets, NAT & DHCP","url":"https://priynshuchouhn.github.io/networks-quick-revision/#ip","description":"Addresses, how to do subnet sums, and how your laptop gets online."},{"@type":"ListItem","position":4,"name":"Routing: Finding the Way","url":"https://priynshuchouhn.github.io/networks-quick-revision/#routing","description":"Longest prefix, distance vector and link state, and what traceroute does."},{"@type":"ListItem","position":5,"name":"TCP in Depth","url":"https://priynshuchouhn.github.io/networks-quick-revision/#tcp","description":"Handshake, closing, flow control and congestion control."},{"@type":"ListItem","position":6,"name":"Sliding Window & Lost Packets","url":"https://priynshuchouhn.github.io/networks-quick-revision/#reliable","description":"Stop-and-wait, Go-Back-N and Selective Repeat, with the sums."},{"@type":"ListItem","position":7,"name":"Ports, Sockets & Connections","url":"https://priynshuchouhn.github.io/networks-quick-revision/#sockets","description":"What identifies a connection, common ports, and pools."},{"@type":"ListItem","position":8,"name":"UDP, QUIC, WebSocket & SSE","url":"https://priynshuchouhn.github.io/networks-quick-revision/#realtime","description":"What to use when a normal request and answer is not enough."},{"@type":"ListItem","position":9,"name":"DNS Step by Step","url":"https://priynshuchouhn.github.io/networks-quick-revision/#dns","description":"How a name becomes an address, record types and TTL."},{"@type":"ListItem","position":10,"name":"HTTPS & TLS","url":"https://priynshuchouhn.github.io/networks-quick-revision/#https","description":"Symmetric and public keys, certificates, and the handshake."},{"@type":"ListItem","position":11,"name":"HTTP, Cookies & Versions","url":"https://priynshuchouhn.github.io/networks-quick-revision/#httpdeep","description":"What a request looks like, how state is kept, and HTTP/1.1 to 3."},{"@type":"ListItem","position":12,"name":"What Happens When You Type a URL","url":"https://priynshuchouhn.github.io/networks-quick-revision/#url","description":"The most asked network question, with a short and a long answer."},{"@type":"ListItem","position":13,"name":"Network Attacks & Defences","url":"https://priynshuchouhn.github.io/networks-quick-revision/#netsecurity","description":"What attackers do at each layer, and what stops them."},{"@type":"ListItem","position":14,"name":"Debug a Network Problem","url":"https://priynshuchouhn.github.io/networks-quick-revision/#netdebug","description":"What each error means, and the order in which to look."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://priynshuchouhn.github.io/"},{"@type":"ListItem","position":2,"name":"Computer Networks Quick Revision","item":"https://priynshuchouhn.github.io/networks-quick-revision/"}]}]}</script>
+<!-- seo:end -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;650;750&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #ffffff; --wash: #eef3fb; --line: #d3dcea; --ink: #14203a; --soft: #52607a;
+    --blue: #1c4fd1; --on-blue: #ffffff; --marker: #ffe14d;
+    --easy: #17704a; --medium: #8a5300; --hard: #b3263a;
+    --L: 45%; --on-c: #ffffff; --h: 222;
+    --shadow: 0 1px 2px rgba(20,32,58,.07), 0 6px 16px rgba(20,32,58,.07);
+    --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --mono: "JetBrains Mono", Menlo, Consolas, monospace;
+  }
+  :root[data-theme=dark] {
+    color-scheme: dark;
+    --paper: #10182a; --wash: #0b1220; --line: #2e3c59; --ink: #e8edf7; --soft: #a5b2cb;
+    --blue: #8fb2ff; --on-blue: #10182a; --marker: #f5d53c;
+    --easy: #6fd3a3; --medium: #f0bd6a; --hard: #ff95a2;
+    --L: 66%; --on-c: #10182a;
+    --shadow: 0 1px 2px rgba(0,0,0,.35), 0 8px 20px rgba(0,0,0,.3);
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; display: flex; flex-direction: column; height: 100dvh; overflow: hidden;
+         background: var(--wash); color: var(--ink); font: 400 14.5px/1.5 var(--sans); }
+  button, input, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+  .hue { --c: hsl(var(--h) 62% var(--L)); }
+
+  /* ---------- top bar ---------- */
+  .top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 12px 20px;
+         background: var(--paper); border-bottom: 1px solid var(--line); z-index: 5; }
+  .brand { cursor: pointer; }
+  .brand h1 { margin: 0; font-size: 19px; font-weight: 750; letter-spacing: -.01em; }
+  .brand h1 mark { background: var(--marker); color: #14203a; padding: 0 .2em; border-radius: 3px; }
+  .brand p { margin: 1px 0 0; color: var(--soft); font-size: 12.5px; }
+  .search { position: relative; flex: 1 1 220px; max-width: 340px; }
+  .search input { width: 100%; padding: 9px 34px 9px 14px; border: 1.5px solid var(--line);
+         border-radius: 999px; background: var(--wash); transition: border-color .15s, box-shadow .15s; }
+  .search input:focus { outline: 0; border-color: var(--blue);
+         box-shadow: 0 0 0 4px color-mix(in srgb, var(--blue) 18%, transparent); }
+  .search kbd { position: absolute; right: 12px; top: 50%; translate: 0 -50%; font: 500 11px var(--mono);
+         color: var(--soft); border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; pointer-events: none; }
+  .search input:focus + kbd, .search input:not(:placeholder-shown) + kbd { display: none; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn { padding: 8px 14px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper);
+         cursor: pointer; font-weight: 500; white-space: nowrap; text-decoration: none; color: inherit;
+         transition: transform .12s, border-color .15s, background .15s; }
+  .btn:hover { border-color: var(--blue); transform: translateY(-1px); }
+  .btn:active { transform: scale(.96); }
+  .btn.primary, .btn.on { background: var(--blue); border-color: var(--blue); color: var(--on-blue); font-weight: 650; }
+  .btn.icon { width: 38px; padding: 8px 0; text-align: center; }
+  .meters { display: flex; align-items: center; gap: 14px; margin-left: auto; }
+  .meter { min-width: 118px; font-size: 12px; color: var(--soft); }
+  .meter b { color: var(--ink); font: 700 12px var(--mono); float: right; }
+  .meter i { display: block; clear: both; height: 6px; margin-top: 5px; border-radius: 6px; background: var(--line); overflow: hidden; }
+  .meter i::after { content: ""; display: block; height: 100%; width: var(--w, 0%); border-radius: 6px;
+         background: var(--fill, var(--blue)); transition: width .5s cubic-bezier(.2,.8,.3,1); }
+  .best { font: 700 12px var(--mono); padding: 5px 10px; border-radius: 999px; background: var(--wash); white-space: nowrap; }
+
+  /* ---------- layout ---------- */
+  .shell { flex: 1; min-height: 0; display: flex; }
+  #side { flex: none; width: 250px; overflow: auto; padding: 14px 10px 30px; background: var(--paper); border-right: 1px solid var(--line); }
+  #side a { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 10px; color: inherit;
+            text-decoration: none; font-weight: 500; }
+  #side a:hover { background: var(--wash); }
+  #side a.on { background: color-mix(in srgb, var(--c, var(--blue)) 14%, var(--paper)); font-weight: 650; }
+  #side .no { flex: none; width: 26px; height: 22px; display: grid; place-items: center; border-radius: 7px;
+              font: 700 11px var(--mono); background: var(--c, var(--ink)); color: var(--on-c); }
+  #side a.plain .no { background: var(--wash); color: var(--soft); }
+  #side .tk { margin-left: auto; color: var(--easy); font-weight: 700; visibility: hidden; }
+  #side a.done .tk { visibility: visible; }
+  #side hr { border: 0; border-top: 1px solid var(--line); margin: 8px 6px; }
+  #stage { flex: 1; min-width: 0; overflow: auto; overflow-anchor: none; padding: 22px 28px 80px;
+           background: radial-gradient(circle, var(--line) 1.1px, transparent 1.3px) 0 0 / 22px 22px local, var(--wash); }
+  .wrap { max-width: 900px; margin: 0 auto; }
+  .tip { margin: 0 0 16px; color: var(--soft); font-size: 13.5px; }
+  .tip b { color: var(--ink); font-weight: 650; }
+  h2.view { margin: 0 0 4px; font-size: 24px; font-weight: 750; letter-spacing: -.01em; }
+
+  /* ---------- home grid ---------- */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(205px, 1fr)); gap: 12px; }
+  .tile { position: relative; display: flex; flex-direction: column; gap: 6px; min-height: 132px; padding: 14px 14px 16px;
+          border-radius: 16px; background: var(--c); color: var(--on-c); text-decoration: none; overflow: hidden;
+          box-shadow: var(--shadow); transition: transform .14s, box-shadow .14s; animation: pop .32s cubic-bezier(.2,.8,.3,1) both;
+          animation-delay: calc(var(--i) * 18ms); }
+  @keyframes pop { from { opacity: 0; transform: translateY(10px) scale(.97); } }
+  .tile:hover { transform: translateY(-3px); box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 25%, transparent), var(--shadow); }
+  .tile:active { transform: scale(.98); }
+  .tile .no { font: 700 11px var(--mono); opacity: .75; }
+  .tile .t { font-size: 17px; font-weight: 750; line-height: 1.2; padding-right: 26px; }
+  .tile .gist { font-size: 12.5px; line-height: 1.35; opacity: .9; flex: 1; }
+  .tile .meta { font: 500 11px var(--mono); opacity: .85; }
+  .tile.done { background: color-mix(in srgb, var(--c) 72%, var(--paper)); }
+  .tick { position: absolute; top: 10px; right: 10px; width: 26px; height: 26px; padding: 0; border-radius: 50%;
+          border: 2px solid color-mix(in srgb, var(--on-c) 55%, transparent); background: transparent; color: transparent;
+          cursor: pointer; font: 700 13px/1 var(--sans); transition: transform .15s, background .15s; z-index: 1; }
+  .tick:hover { transform: scale(1.15); color: var(--on-c); }
+  .done > .tick { background: var(--on-c); border-color: var(--on-c); color: var(--c); }
+
+  /* ---------- topic page ---------- */
+  .back { display: none; }
+  .hero { position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 18px; padding: 20px 22px;
+          border-radius: 20px; background: var(--c); color: var(--on-c); box-shadow: var(--shadow); }
+  .hero .txt { flex: 1 1 320px; min-width: 0; }
+  .hero .no { font: 700 12px var(--mono); opacity: .8; letter-spacing: .06em; text-transform: uppercase; }
+  .hero h2 { margin: 2px 0 6px; font-size: 30px; font-weight: 750; line-height: 1.1; letter-spacing: -.015em; }
+  .hero p { margin: 0; font-size: 15px; opacity: .95; max-width: 56ch; }
+  .hero .acts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .hero .btn { background: color-mix(in srgb, var(--on-c) 14%, transparent); border-color: transparent; color: var(--on-c); font-weight: 650; }
+  .hero .btn:hover { background: color-mix(in srgb, var(--on-c) 24%, transparent); }
+  .hero .btn.is { background: var(--on-c); color: var(--c); }
+  .chips { position: sticky; top: -22px; z-index: 3; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+           margin: 12px -6px 0; padding: 8px 6px; background: color-mix(in srgb, var(--wash) 88%, transparent); backdrop-filter: blur(6px); }
+  .chips::-webkit-scrollbar { display: none; }
+  .chips button { flex: none; padding: 6px 12px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper);
+           cursor: pointer; font-size: 13px; font-weight: 500; transition: background .15s, border-color .15s; }
+  .chips button:hover { border-color: var(--c); }
+  .chips button.on { background: var(--c); border-color: var(--c); color: var(--on-c); font-weight: 650; }
+  .sec { margin-top: 12px; padding: 18px 20px 20px; border-radius: 16px; background: var(--paper); border: 1.5px solid var(--line);
+         scroll-margin-top: 44px; transition: box-shadow .3s; }
+  .sec.flash { box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 35%, transparent); }
+  .sec > h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 17px; font-weight: 750; }
+  .sec > h3 span { flex: none; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 8px;
+         font: 700 11px var(--mono); background: color-mix(in srgb, var(--c) 16%, var(--paper)); color: var(--c); }
+  .sec h4 { margin: 18px 0 8px; font-size: 15px; font-weight: 750; }
+  .sec p { margin: 0 0 10px; }
+  .sec > :last-child, .pat > :last-child { margin-bottom: 0; }
+  .sec ul, .sec ol { margin: 0 0 10px; padding-left: 22px; }
+  .sec li { margin: 3px 0; }
+  .sec li::marker { color: var(--c); font-weight: 700; }
+  .sec code, .hit code { font: 500 .9em var(--mono); padding: 1px 5px; border-radius: 6px; background: var(--wash); border: 1px solid var(--line); }
+  .note { padding: 10px 14px; border-radius: 12px; border-left: 4px solid var(--marker); background: color-mix(in srgb, var(--marker) 16%, var(--paper)); }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+  .facts span { display: inline-flex; align-items: center; gap: 8px; padding: 4px 6px 4px 12px; border-radius: 999px;
+         background: var(--wash); border: 1px solid var(--line); font-size: 13px; color: var(--soft); }
+
+  .nav2 { display: flex; gap: 10px; margin-top: 16px; }
+  .nav2 a { flex: 1; display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-radius: 14px; background: var(--paper);
+         border: 1.5px solid var(--line); text-decoration: none; color: inherit; font-weight: 650; transition: border-color .15s, transform .12s; }
+  .nav2 a:hover { border-color: var(--blue); transform: translateY(-2px); }
+  .nav2 a small { font: 500 11px var(--mono); color: var(--soft); text-transform: uppercase; letter-spacing: .06em; }
+  .nav2 a.next { text-align: right; }
+  .credit { margin: 26px 0 0; text-align: center; color: var(--soft); font-size: 12.5px; }
+
+  /* complexity pills */
+  .cx { display: inline-block; font: 700 12px var(--mono); padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+        color: var(--k); background: color-mix(in srgb, var(--k) 13%, var(--paper)); transition: filter .25s; }
+  .cx.wrapok { white-space: normal; border-radius: 12px; }
+  .c1 { --k: var(--easy); } .clog { --k: var(--blue); } .cn { --k: var(--soft); } .cnlog { --k: var(--medium); } .cbad { --k: var(--hard); }
+  body.recall .hid { cursor: pointer; }
+  body.recall .hid:not(.shown) { filter: blur(7px); user-select: none; -webkit-user-select: none; }
+  body.recall .hid.shown { animation: reveal .3s; }
+  @keyframes reveal { from { transform: scale(.94); } 60% { transform: scale(1.03); } }
+
+  /* tables */
+  .tbl { overflow-x: auto; margin: 0 0 10px; border: 1px solid var(--line); border-radius: 12px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font: 500 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft);
+       padding: 9px 12px; background: var(--wash); white-space: nowrap; }
+  td { padding: 9px 12px; border-top: 1px solid var(--line); vertical-align: middle; }
+  td:first-child { font-weight: 650; }
+  td code { white-space: pre-wrap; word-break: break-word; }
+  tbody tr:hover { background: color-mix(in srgb, var(--c, var(--blue)) 5%, transparent); }
+
+  /* code */
+  .code { margin: 0 0 10px; border-radius: 12px; overflow: hidden; background: #0d1322; color: #e6ebf5; }
+  .code figcaption { display: flex; align-items: center; gap: 10px; padding: 7px 8px 7px 14px; background: #161e33;
+        font: 500 11px var(--mono); letter-spacing: .05em; text-transform: uppercase; color: #9fb0d0; }
+  .code figcaption button { margin-left: auto; padding: 3px 10px; border: 1px solid #334164; border-radius: 999px; background: none;
+        color: #cdd8ee; cursor: pointer; font: 500 11px var(--mono); }
+  .code figcaption button:hover { border-color: #8fb2ff; }
+  .code pre { margin: 0; padding: 14px 16px; overflow-x: auto; font: 500 13px/1.6 var(--mono); tab-size: 4; }
+  .code i, td code i { font-style: normal; } td code { display: inline-block; max-width: 100%; }
+  td code .k { color: var(--blue); } td code .t { color: var(--hard); } td code .n { color: var(--medium); } td code .s { color: var(--easy); } td code .c { color: var(--soft); }
+  .code .k { color: #82aaff; } .code .t { color: #ff8fa3; } .code .n { color: #f7a072; } .code .s { color: #a8dba8; } .code .c { color: #7d8aa5; }
+
+  /* pattern cards + terms */
+  .pat { margin: 0 0 12px; padding: 14px 16px; border-radius: 14px; border: 1.5px solid color-mix(in srgb, var(--c) 45%, var(--line));
+         background: color-mix(in srgb, var(--c) 5%, var(--paper)); }
+  .pat h4 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 8px; font-size: 15.5px; }
+  .pat h4 small { font: 500 11.5px var(--mono); padding: 2px 9px; border-radius: 999px; color: var(--c);
+         background: color-mix(in srgb, var(--c) 14%, var(--paper)); }
+  .use { display: flex; gap: 8px; align-items: baseline; }
+  .use b { flex: none; font: 700 10.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--c); }
+  dl.terms { display: grid; grid-template-columns: minmax(120px, max-content) 1fr; gap: 0; margin: 0 0 10px;
+         border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  dl.terms dt, dl.terms dd { margin: 0; padding: 9px 12px; border-top: 1px solid var(--line); }
+  dl.terms dt { font-weight: 650; background: color-mix(in srgb, var(--c) 7%, var(--paper)); }
+  dl.terms dt:first-of-type, dl.terms dt:first-of-type + dd { border-top: 0; }
+
+  /* interview questions */
+  .qas { display: grid; gap: 8px; }
+  .qa { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .qa summary { display: flex; gap: 10px; padding: 11px 14px; cursor: pointer; font-weight: 650; list-style: none; }
+  .qa summary::-webkit-details-marker { display: none; }
+  .qa summary::before { content: "+"; flex: none; width: 10px; font: 700 14px/1.5 var(--mono); color: var(--c); }
+  .qa[open] summary::before { content: "–"; }
+  .qa summary:hover { background: color-mix(in srgb, var(--c) 6%, transparent); }
+  .sec .qa p { margin: 0; padding: 0 14px 13px 34px; }
+  @media (min-width: 901px) and (max-width: 1480px) { #bigo, #iq { display: none; } }   /* the sidebar has both links */
+  .jump { display: inline-flex; margin: 0 0 16px; }
+  .sec code, .hit code { overflow-wrap: anywhere; }
+  .tile .adv { align-self: flex-start; font: 700 10px var(--mono); letter-spacing: .04em; text-transform: uppercase; padding: 1px 7px; border-radius: 999px; border: 1px solid currentColor; opacity: .85; }
+  .g-opts .q-ann, .g-opts .q-set, .g-opts .q-act, .g-opts .q-sec { font-family: var(--mono); font-size: 13px; font-weight: 500; white-space: pre-wrap; word-break: break-word; text-align: left; }
+  #side .lbl { margin: 12px 10px 4px; font: 700 10.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+
+  /* big-o + search */
+  .filter { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 4px; }
+  .filter button { padding: 6px 12px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper); cursor: pointer;
+         font: 700 12px var(--mono); }
+  .filter button.on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .sec h3 a { color: inherit; text-decoration: none; }
+  .sec h3 a:hover { text-decoration: underline; text-underline-offset: .2em; }
+  .bo td:last-child { text-align: right; white-space: nowrap; }
+  .bo .cx + .cx { margin-left: 6px; }
+  .bo small { font: 500 10.5px var(--mono); color: var(--soft); margin: 0 4px 0 8px; text-transform: uppercase; }
+  .hit { display: block; width: 100%; text-align: left; margin-top: 8px; padding: 12px 16px; border-radius: 14px; cursor: pointer;
+         background: var(--paper); border: 1.5px solid var(--line); transition: border-color .15s, transform .12s; }
+  .hit:hover { border-color: var(--c); transform: translateX(3px); }
+  .hit small { display: block; margin-bottom: 3px; font: 700 11px var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--c); }
+  mark { background: var(--marker); color: #14203a; border-radius: 3px; padding: 0 1px; }
+
+  /* ---------- quiz + flashcards ---------- */
+  dialog { border: 0; padding: 0; border-radius: 22px; background: var(--paper); color: var(--ink);
+           width: min(540px, calc(100vw - 28px)); box-shadow: 0 30px 80px rgba(0,0,0,.35); }
+  dialog::backdrop { background: rgba(10,16,30,.55); backdrop-filter: blur(4px); }
+  dialog[open] { animation: rise .3s cubic-bezier(.2,.8,.3,1); }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px) scale(.97); } }
+  .g-head { display: flex; align-items: center; gap: 10px; padding: 16px 20px 0; }
+  .g-head select { flex: 1; min-width: 0; padding: 7px 10px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--wash); }
+  .g-stat { font: 700 13px var(--mono); padding: 5px 10px; border-radius: 999px; background: var(--wash); white-space: nowrap; }
+  .g-close { width: 34px; height: 34px; border: 0; border-radius: 50%; background: var(--wash); cursor: pointer; font-size: 16px; }
+  .g-track { height: 5px; margin: 14px 20px 0; border-radius: 5px; background: var(--line); overflow: hidden; }
+  .g-track i { display: block; height: 100%; width: var(--w, 0%); background: var(--blue); transition: width .35s; }
+  .g-body { padding: 22px 20px 20px; }
+  .g-kicker { margin: 0; font: 500 11.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+  .g-cue { margin: 8px 0 18px; font-size: 21px; font-weight: 750; line-height: 1.25; text-wrap: balance; min-height: 2.5em; }
+  .g-cue.long { font-size: 17px; font-weight: 650; text-wrap: pretty; }
+  .g-opts { display: grid; gap: 9px; }
+  .g-opts button { display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px 14px; cursor: pointer;
+           border: 1.5px solid var(--line); border-radius: 14px; background: var(--paper); font-weight: 500; font-size: 15px;
+           transition: transform .12s, border-color .15s, background .15s; animation: pop .3s both; animation-delay: calc(var(--i) * 45ms); }
+  .g-opts button kbd { font: 700 11px var(--mono); color: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: 2px 7px; }
+  .g-opts button:not(:disabled):hover { border-color: var(--blue); transform: translateX(4px); }
+  .g-opts button:disabled { cursor: default; }
+  .g-opts .right { border-color: var(--easy); background: color-mix(in srgb, var(--easy) 14%, var(--paper)); font-weight: 650; }
+  .g-opts .wrong { border-color: var(--hard); background: color-mix(in srgb, var(--hard) 12%, var(--paper)); animation: shake .35s; }
+  @keyframes shake { 25% { transform: translateX(-6px); } 50% { transform: translateX(6px); } 75% { transform: translateX(-3px); } }
+  .g-foot { display: flex; align-items: center; gap: 12px; min-height: 42px; margin-top: 16px; }
+  .g-foot p { margin: 0; flex: 1; color: var(--soft); }
+  .g-foot p b { color: var(--ink); }
+  .g-end { text-align: center; padding: 10px 0 4px; }
+  .g-end .big { font: 750 54px/1 var(--sans); margin: 6px 0; }
+  .g-end p { color: var(--soft); margin: 6px 0 18px; }
+  .fc { display: block; width: 100%; height: 260px; padding: 0; border: 0; background: none; cursor: pointer;
+        touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+  .fc-in { width: 100%; height: 100%; }
+  .fc.turn .fc-in { animation: turn .34s cubic-bezier(.2,.8,.3,1); }
+  @keyframes turn { from { transform: scaleX(0); } }
+  .fc-face { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 12px; padding: 20px; text-align: center; border-radius: 18px; border: 1.5px solid var(--line); background: var(--wash); }
+  .fc-face.rear { border-color: var(--blue); background: color-mix(in srgb, var(--blue) 12%, var(--paper)); }
+  .fc:not(.flip) .fc-face.rear, .fc.flip .fc-face:not(.rear) { display: none; }
+  .fc-face b { font-size: 21px; font-weight: 750; line-height: 1.25; text-wrap: balance; }
+  .fc-face.rear b { font-size: 24px; color: var(--blue); }
+  .fc-face b.long { font-size: 16px; font-weight: 650; line-height: 1.4; text-wrap: pretty; }
+  .fc-face small { font: 500 11.5px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+  .fc-acts { display: flex; gap: 10px; margin-top: 14px; }
+  .fc-acts .btn { flex: 1; min-height: 44px; }
+  .fc-acts .again { color: var(--hard); } .fc-acts .got { color: var(--easy); }
+  .fc-tip { margin: 12px 0 0; text-align: center; color: var(--soft); font-size: 12.5px; }
+  .tabs { display: none; }
+  .bit { position: fixed; width: 8px; height: 8px; border-radius: 2px; pointer-events: none; z-index: 99; }
+
+  /* ---------- phones ---------- */
+  @media (max-width: 900px) { #side { display: none; } }
+  @media (max-width: 720px) {
+    .top { padding: 10px 12px; gap: 8px 10px; }
+    .brand h1 { font-size: 15px; }
+    .brand p, .search kbd, .best { display: none; }
+    .search { flex: 1 1 80px; max-width: none; }
+    .search input { font-size: 16px; padding: 8px 12px; }
+    #play, #flash, #recall, #bigo, #iq { display: none; }
+    .btn { min-height: 40px; }
+    .meters { margin-left: 0; width: 100%; gap: 12px; }
+    .meter { flex: 1; min-width: 0; }
+    #stage { padding: 14px 12px 28px; }
+    h2.view { font-size: 20px; }
+    .grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .tile { min-height: 96px; padding: 12px 12px 14px; }
+    .tile .gist { display: none; }
+    .tile .t { font-size: 15px; flex: 1; }
+    .back { display: inline-flex; align-items: center; min-height: 40px; margin: 0 0 10px; padding: 0 14px 0 10px;
+        border: 1.5px solid var(--line); border-radius: 999px; background: var(--paper); font-weight: 500; text-decoration: none; color: inherit; }
+    .hero { padding: 16px; border-radius: 16px; }
+    .hero h2 { font-size: 24px; }
+    .hero .btn { min-height: 40px; }
+    .chips { top: -14px; }
+    .sec { padding: 14px 14px 16px; border-radius: 14px; }
+    .code pre { font-size: 12px; padding: 12px; }
+    dl.terms { grid-template-columns: 1fr; }
+    dl.terms dd { border-top: 0; padding-top: 0; }
+    dl.terms dt { background: none; padding-bottom: 2px; }
+    dl.terms dt:first-of-type + dd { border-top: 0; }
+    /* wide tables turn into stacked rows */
+    table.stack thead { display: none; }
+    table.stack tr { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; padding: 10px 12px; border-top: 1px solid var(--line); }
+    table.stack tr:first-child { border-top: 0; }
+    table.stack td { padding: 0; border: 0; }
+    table.stack td:first-child { flex: 1 1 50%; order: 1; }
+    table.stack td.cxc { flex: none; order: 2; }
+    table.stack td.cxc[data-l]::before { content: attr(data-l) " "; font: 500 10.5px var(--mono); color: var(--soft); text-transform: uppercase; }
+    table.stack td.wide { flex: 1 1 100%; order: 3; color: var(--soft); }
+    table.stack td.wide[data-l]::before { content: attr(data-l) ": "; font-size: 12px; font-weight: 650; }
+    .bo td:last-child { white-space: normal; }
+    .nav2 a { padding: 10px 12px; font-size: 13.5px; }
+    .tabs { display: flex; flex: none; background: var(--paper); border-top: 1px solid var(--line);
+        padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); z-index: 5; }
+    .tabs button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; min-height: 50px; padding: 6px 2px;
+        border: 0; border-radius: 12px; background: none; color: var(--soft); font-size: 11px; font-weight: 500; cursor: pointer; }
+    .tabs svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .tabs button.on { color: var(--blue); background: color-mix(in srgb, var(--blue) 10%, transparent); font-weight: 650; }
+    .tabs button:active { transform: scale(.95); }
+    .g-head { padding: 14px 14px 0; gap: 8px; }
+    .g-track { margin: 12px 14px 0; }
+    .g-body { padding: 18px 14px 16px; }
+    .g-cue { font-size: 19px; text-wrap: pretty; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  .fc-face b { overflow-wrap: anywhere; }
+  .map dt a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .map dt a.ext { color: var(--blue); }
+  /* step flows, sample answers, level tag */
+  .flow { margin: 0 0 14px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--wash); }
+  .flow ol { display: flex; flex-wrap: wrap; gap: 8px 4px; margin: 0; padding: 0; list-style: none; }
+  .sec .flow li { display: flex; align-items: center; gap: 4px; margin: 0; font-size: 13px; font-weight: 650; }
+  .flow li span { padding: 5px 10px; border: 1px solid color-mix(in srgb, var(--c) 45%, var(--line)); border-radius: 8px; background: var(--paper); }
+  .flow li + li::before { content: "→"; color: var(--c); font-weight: 750; }
+  .flow figcaption { margin-top: 8px; font-size: 12.5px; color: var(--soft); }
+  .say { margin: 0 0 14px; padding: 12px 16px 14px; border-radius: 4px 16px 16px 16px; border: 1.5px solid color-mix(in srgb, var(--easy) 45%, var(--line)); background: color-mix(in srgb, var(--easy) 7%, var(--paper)); }
+  .say figcaption { margin-bottom: 4px; font: 700 11px var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--easy); }
+  .say blockquote { margin: 0; line-height: 1.6; }
+  .say.bad { border-color: color-mix(in srgb, var(--hard) 40%, var(--line)); background: color-mix(in srgb, var(--hard) 6%, var(--paper)); }
+  .say.bad figcaption { color: var(--hard); }
+  .qa summary span { flex: 1; }
+  .lv { align-self: flex-start; flex: none; margin-top: 1px; padding: 1px 7px; border: 1px solid color-mix(in srgb, var(--c) 50%, var(--line)); border-radius: 999px; font: 700 10.5px/1.6 var(--mono); color: var(--c); }
+  /* long title: own row on phones, shorter search on laptops */
+  @media (max-width: 720px) { .brand { flex: 1 0 100%; } }
+  @media (min-width: 901px) and (max-width: 1500px) { .search { flex: 1 1 120px; min-width: 0; } }
+</style>
+<script>
+  // Analytics with consent. Visitors in Europe are asked first; elsewhere it is on by default and can be switched off
+  // from the "Analytics choices" link. Never runs on localhost or a file opened from disk.
+  (() => {
+    const GA_ID = "GTM-TQP64W46";   // Google tag ID from the Analytics install snippet (a "G-…" measurement ID also works)
+    const CLARITY_ID = "zxp51d0idk";  // Microsoft Clarity project ID
+    const KEY = "dsa-analytics";      // "yes" or "no"; one answer covers every page on this site
+    const live = location.protocol === "https:" && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+    let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch {}
+    // EU, EEA, UK and Switzerland by clock setting, including the EU's overseas regions. An unknown timezone is asked too.
+    const mustAsk = !tz || /^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Asia\/(Nicosia|Famagusta)|Arctic\/|Indian\/(Reunion|Mayotte)|America\/(Cayenne|Guadeloupe|Martinique|Marigot|St_Barthelemy))/.test(tz);
+    const saved = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
+    const allowed = () => saved() === "yes" || (saved() !== "no" && !mustAsk);
+    const load = src => { const s = document.createElement("script"); s.async = true; s.src = src; document.head.append(s); };
+    let running = false;
+    function start() {
+      if (running || !live) return; running = true;
+      if (GA_ID) { window.dataLayer = window.dataLayer || []; window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+        window.gtag("js", new Date());
+        if (GA_ID.startsWith("GTM-")) load("https://www.googletagmanager.com/gtm.js?id=" + GA_ID);          // as in Google's own snippet for this tag
+        else { window.gtag("config", GA_ID); load("https://www.googletagmanager.com/gtag/js?id=" + GA_ID); } }
+      if (CLARITY_ID) { window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+        load("https://www.clarity.ms/tag/" + CLARITY_ID); window.clarity("consent"); }
+    }
+    function stop() {                                  // scripts already on the page cannot be unloaded, so tell them to stop; nothing loads from the next visit
+      if (!running) return;
+      if (window.gtag) window.gtag("consent", "update", { analytics_storage: "denied" });
+      if (window.clarity) window.clarity("consent", false);
+    }
+    if (allowed()) start();
+
+    // ---- banner ----
+    let bar = null;
+    function choose(yes) { try { localStorage.setItem(KEY, yes ? "yes" : "no"); } catch {} yes ? start() : stop(); if (bar) bar.hidden = true; }
+    function ask() {
+      if (!bar) {
+        const css = document.createElement("style");
+        css.textContent = `.an-bar { position: fixed; left: 50%; translate: -50% 0; z-index: 30; display: flex; align-items: center; gap: 12px 16px; width: min(720px, calc(100vw - 24px));
+            padding: 14px 16px; border-radius: 16px; background: var(--paper, #fff); color: var(--ink, #14203a); border: 1.5px solid var(--line, #d3dcea);
+            box-shadow: 0 12px 40px rgba(0,0,0,.22); font: 400 13.5px/1.5 var(--sans, system-ui, sans-serif); }
+          .an-bar[hidden] { display: none; } .an-bar div { flex: 1; min-width: 0; } .an-bar b { display: block; font-size: 14.5px; font-weight: 750; }
+          .an-bar span { color: var(--soft, #52607a); } .an-bar i { font-style: normal; font-size: 12px; white-space: nowrap; } .an-bar p { display: flex; gap: 8px; margin: 0; flex: none; }
+          .an-bar button { padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--line, #d3dcea); background: var(--paper, #fff); color: inherit; font: inherit; font-weight: 650; cursor: pointer; }
+          .an-bar button:hover { border-color: var(--blue, #1c4fd1); }
+          @media (max-width: 600px) { .an-bar { flex-direction: column; align-items: stretch; } .an-bar button { flex: 1; min-height: 42px; } }`;
+        document.head.append(css);
+        bar = document.createElement("section"); bar.className = "an-bar"; bar.setAttribute("aria-label", "Analytics choice");
+        bar.innerHTML = `<div><b>Quick question</b><span>Can we track which topics you open? It helps us build better content. Uses Google Analytics and Microsoft Clarity (clicks and scrolling).</span></div>
+          <p><button type="button" data-an="no">Nope</button><button type="button" data-an="yes">Okay</button></p>`;
+        bar.onclick = e => { const b = e.target.closest("[data-an]"); if (b) choose(b.dataset.an === "yes"); };
+        document.body.append(bar);
+      }
+      const tabs = document.querySelector("nav.tabs");                // sit above the phone tab bar where a page has one
+      bar.style.bottom = 12 + (tabs ? tabs.offsetHeight : 0) + "px"; bar.hidden = false;
+    }
+    window.analyticsChoices = ask;
+    document.addEventListener("click", e => { if (e.target.closest && e.target.closest("[data-analytics-choices]")) ask(); });
+    const first = () => { if (live && mustAsk && !saved()) ask(); };
+    document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", first) : first();
+  })();
+</script>
+</head>
+<body>
+<!-- seo:noscript:start (read by crawlers and assistants that do not run scripts; hidden in a normal browser) -->
+<noscript>
+  <h1>Computer Networks Quick Revision</h1>
+  <p>Interactive computer networks revision for SDE-1 to SDE-2: 14 topics on OSI layers, IP and routing, TCP, DNS, HTTPS, HTTP and debugging, 93 interview questions, flashcards and quizzes.</p>
+  <h2>Topics</h2>
+  <ul><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#layers">OSI &amp; TCP/IP Layers</a>: Seven layers in books, four in practice, and what each one adds.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#datalink">Frames, MAC &amp; Error Checks</a>: How a switch learns, who may send, and how broken bits are found.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#ip">IP, Subnets, NAT &amp; DHCP</a>: Addresses, how to do subnet sums, and how your laptop gets online.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#routing">Routing: Finding the Way</a>: Longest prefix, distance vector and link state, and what traceroute does.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#tcp">TCP in Depth</a>: Handshake, closing, flow control and congestion control.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#reliable">Sliding Window &amp; Lost Packets</a>: Stop-and-wait, Go-Back-N and Selective Repeat, with the sums.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#sockets">Ports, Sockets &amp; Connections</a>: What identifies a connection, common ports, and pools.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#realtime">UDP, QUIC, WebSocket &amp; SSE</a>: What to use when a normal request and answer is not enough.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#dns">DNS Step by Step</a>: How a name becomes an address, record types and TTL.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#https">HTTPS &amp; TLS</a>: Symmetric and public keys, certificates, and the handshake.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#httpdeep">HTTP, Cookies &amp; Versions</a>: What a request looks like, how state is kept, and HTTP/1.1 to 3.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#url">What Happens When You Type a URL</a>: The most asked network question, with a short and a long answer.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#netsecurity">Network Attacks &amp; Defences</a>: What attackers do at each layer, and what stops them.</li><li><a href="https://priynshuchouhn.github.io/networks-quick-revision/#netdebug">Debug a Network Problem</a>: What each error means, and the order in which to look.</li></ul>
+  <h2>Related pages</h2>
+  <ul><li><a href="https://priynshuchouhn.github.io/os-quick-revision/">Operating Systems Quick Revision</a>: Interactive operating systems revision for SDE-1 to SDE-2.</li><li><a href="https://priynshuchouhn.github.io/dbms-quick-revision/">DBMS Quick Revision</a>: Interactive DBMS revision for SDE-1 to SDE-2.</li><li><a href="https://priynshuchouhn.github.io/hr-quick-revision/">HR &amp; Behavioural Quick Revision</a>: Interactive HR and behavioural interview prep for SDE-1 to SDE-2.</li><li><a href="https://priynshuchouhn.github.io/microservices-quick-revision/">Microservices, Kafka &amp; Redis Quick Revision</a>: Interactive microservices, Kafka and Redis revision for SDE-1 to SDE-2.</li><li><a href="https://priynshuchouhn.github.io/testing-quick-revision/">Testing Quick Revision</a>: Interactive software testing revision for SDE-1 to SDE-2.</li><li><a href="https://priynshuchouhn.github.io/java-quick-revision/">Java Quick Revision</a>: Java revision guide: collections, threads, JVM.</li><li><a href="https://priynshuchouhn.github.io/spring-boot-quick-revision/">Spring Boot Quick Revision</a>: Spring Boot revision guide with annotations.</li><li><a href="https://priynshuchouhn.github.io/hld-quick-revision/">HLD Quick Revision</a>: System design revision guide with design problems.</li><li><a href="https://priynshuchouhn.github.io/lld-quick-revision/">LLD Quick Revision</a>: Low-level design guide with worked Java designs.</li><li><a href="https://priynshuchouhn.github.io/sql-quick-revision/">SQL Quick Revision</a>: SQL revision guide with runnable queries.</li><li><a href="https://priynshuchouhn.github.io/dsa-quick-revision/">DSA Quick Revision</a>: Data structures and algorithms revision guide.</li></ul>
+  <p>This page needs JavaScript for its interactive features.</p>
+</noscript>
+<!-- seo:noscript:end -->
+<header class="top">
+  <div class="brand" id="brand">
+    <h1>Computer Networks Quick <mark>Revision</mark></h1>
+    <p>14 topics: TCP, DNS, TLS, HTTP, routing.</p>
+  </div>
+  <label class="search">
+    <input id="q" type="search" placeholder="Search anything…" aria-label="Search every topic">
+    <kbd>/</kbd>
+  </label>
+  <div class="actions">
+    <button class="btn primary" id="play">▶ Quiz me</button>
+    <button class="btn" id="flash" title="One fact per card: tap to flip, swipe to sort">Flashcards</button>
+    <button class="btn" id="recall" title="Blur definitions and code; tap one to reveal it">Hide answers</button>
+    <button class="btn" id="bigo" title="Every topic and the guide that covers it">Topic map</button>
+    <button class="btn" id="iq" title="Every interview question in the guide on one page">Interview Q&amp;A</button>
+    <button class="btn icon" id="theme" title="Switch light / dark" aria-label="Switch light or dark theme">◐</button>
+  </div>
+  <div class="meters">
+    <span class="best" id="best" title="Best quiz streak"></span>
+    <div class="meter" id="m-rev">Revised <b></b><i></i></div>
+  </div>
+</header>
+
+<div class="shell">
+  <nav id="side" aria-label="Topics"></nav>
+  <main id="stage"></main>
+</div>
+
+<nav class="tabs" aria-label="Sections">
+  <button id="t-home" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Topics</button>
+  <button id="t-bigo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 6.500l5.500-2.500 6 2.500 5.500-2.500v13.500l-5.500 2.500-6-2.500-5.500 2.500z"/><path d="M9 4v13.500M15 6.500V20"/></svg>Map</button>
+  <button id="t-cards"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="4" width="12" height="16" rx="2"/><path d="M4 7v10"/></svg>Cards</button>
+  <button id="t-quiz"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M10 8.5v7l5.5-3.5z"/></svg>Quiz</button>
+  <button id="t-hide" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.500-6.500S21.500 12 21.500 12s-3.500 6.500-9.500 6.500S2.500 12 2.500 12z"/><circle cx="12" cy="12" r="2.8"/></svg><span>Hide</span></button>
+</nav>
+
+<dialog id="game" aria-label="Quiz">
+  <div class="g-head">
+    <select id="g-topic" aria-label="Quiz topic"></select>
+    <span class="g-stat" id="g-score" title="Score this round">0</span>
+    <span class="g-stat" id="g-streak" title="Current streak">🔥 0</span>
+    <button class="g-close" id="g-close" aria-label="Close quiz">✕</button>
+  </div>
+  <div class="g-track"><i id="g-bar"></i></div>
+  <div class="g-body" id="g-body"></div>
+</dialog>
+
+<dialog id="cards" aria-label="Flashcards">
+  <div class="g-head">
+    <select id="c-topic" aria-label="Flashcard topic"></select>
+    <span class="g-stat" id="c-count" title="Cards you knew">0/0</span>
+    <button class="g-close" id="c-close" aria-label="Close flashcards">✕</button>
+  </div>
+  <div class="g-track"><i id="c-bar"></i></div>
+  <div class="g-body" id="c-body"></div>
+</dialog>
+
+<script>
+/* Content. One object per topic: id, t: title, g: starts a sidebar group, gist, s: sections of { h: heading, b: blocks }.
+   Blocks: {p} paragraph, {note}, {ul}, {ol}, {code, cap, l: language}, {terms: [[term, definition]]},
+           {tb: {hd, rows, term}} table, {qa: [[question, answer, 2 if it is an SDE-2 question]]},
+           {flow: [step, step], cap}, {say: "sample answer", cap, bad: true for a weak one}.
+   Markup inside text: **bold** and `code`. "// →" in the code shows what that line prints. */
+const T = [
+{ id: "layers", g: "Links & addresses", t: "OSI & TCP/IP Layers", gist: "Seven layers in books, four in practice, and what each one adds.", s: [
+  { h: "The seven layers", b: [
+    { tb: { hd: ["Layer", "Job", "Examples", "Unit"], rows: [
+      ["7 Application", "What the user’s program speaks", "HTTP, DNS, SMTP, SSH", "Data"],
+      ["6 Presentation", "Format, encryption, compression", "TLS is often placed here, JSON, JPEG", "Data"],
+      ["5 Session", "Start, keep and end a conversation", "RPC sessions", "Data"],
+      ["4 Transport", "From program to program, with ports", "TCP, UDP", "Segment (UDP: datagram)"],
+      ["3 Network", "From machine to machine across networks", "IP, ICMP, routers", "Packet"],
+      ["2 Data link", "To the next device on the same network", "Ethernet, Wi-Fi, switches, MAC", "Frame"],
+      ["1 Physical", "Bits as electricity, light or radio", "Cable, fibre, hub", "Bit"] ] } },
+    { p: "Real networks use the **TCP/IP model** with four: Application (OSI 5 to 7), Transport, Internet and Link." } ] },
+  { h: "Wrapping", b: [
+    { flow: ["HTTP message", "+ TCP header", "+ IP header", "+ Ethernet header", "Bits on the wire"], cap: "Encapsulation: each layer adds its own header. The receiver takes them off in reverse" },
+    { note: "Headers for IP and TCP stay the same all the way (unless NAT changes them). The Ethernet header is replaced at **every router**." } ] },
+  { h: "Devices", b: [
+    { tb: { hd: ["Device", "What it does"], term: true, k: "Which device is this?", rows: [
+      ["Hub", "Repeats everything to every port. Old"],
+      ["Switch", "Sends a frame only to the right port, using MAC addresses"],
+      ["Router", "Connects different networks and chooses the path, using IP"],
+      ["Firewall", "Allows or blocks traffic by rules"],
+      ["Gateway", "The exit from your network to others. At home, your Wi-Fi box"] ] } } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["Name the OSI layers.", "Physical, Data link, Network, Transport, Session, Presentation, Application. From the bottom: “Please Do Not Throw Sausage Pizza Away”."],
+    ["OSI vs TCP/IP model?", "OSI has seven layers and is for teaching. TCP/IP has four and is what the internet uses."],
+    ["Switch vs router?", "A switch works inside one network with MAC addresses. A router joins networks with IP addresses."],
+    ["MAC vs IP address?", "A MAC names the network card and matters only on the local link. An IP says where the machine is in the network and is used end to end."],
+    ["At which layer does a load balancer work?", "Layer 4 decides by IP and port. Layer 7 reads HTTP, so it can decide by path or header.", 2],
+    ["What is MTU?", "The largest packet a link can carry, usually 1,500 bytes on Ethernet. If it is wrong on a VPN, small requests work and big ones hang.", 2] ] } ] } ] },
+
+{ id: "datalink", t: "Frames, MAC & Error Checks", gist: "How a switch learns, who may send, and how broken bits are found.", s: [
+  { h: "What layer 2 does", b: [
+    { ul: ["Cuts bits into **frames** with a start and an end.", "Delivers them inside **one** local network, by MAC address.", "Finds broken frames and drops them.", "Decides who may send on a shared medium."] },
+    { p: "A **switch** learns. It notes which MAC address came in at which port. For an unknown address it sends the frame to all ports, and the answer teaches it the right one." },
+    { terms: [
+      ["MTU", "The largest packet a link carries, 1,500 bytes on normal Ethernet."],
+      ["VLAN", "One physical switch split into several separate networks."],
+      ["Broadcast domain", "All devices that receive a message sent to everyone. A router ends it."],
+      ["Collision domain", "Devices whose signals can crash into each other. Each switch port is its own."] ] } ] },
+  { h: "Who may send?", b: [
+    { tb: { hd: ["", "CSMA/CD", "CSMA/CA"], rows: [
+      ["Used in", "Old shared Ethernet", "Wi-Fi"],
+      ["Idea", "Listen, send, stop if signals crash", "Listen, wait a random time, then send"],
+      ["Why", "A cable can hear the crash", "A radio cannot hear others while it sends"],
+      ["Confirmation", "None", "An ACK for each frame"] ] } },
+    { p: "Modern switched Ethernet is full duplex: nobody shares the wire, so CSMA/CD is not needed any more." } ] },
+  { h: "Finding errors", b: [
+    { tb: { hd: ["Method", "Finds", "Used in"], rows: [
+      ["Parity bit", "Any odd number of flipped bits", "Simple memory, serial lines"],
+      ["Checksum", "Many errors, but not swapped words", "IP, TCP, UDP"],
+      ["CRC", "All short bursts of errors", "Ethernet, Wi-Fi, ZIP"],
+      ["Hamming code", "Corrects one bit", "ECC memory"] ] } },
+    { cap: "CRC is a division without carry", code:
+`class Crc {
+    static String remainder(String data, String divisor) {
+        char[] bits = (data + "0".repeat(divisor.length() - 1)).toCharArray();
+        for (int i = 0; i < data.length(); i++)
+            if (bits[i] == '1')
+                for (int j = 0; j < divisor.length(); j++)
+                    bits[i + j] = bits[i + j] == divisor.charAt(j) ? '0' : '1';       // XOR
+        return new String(bits, data.length(), divisor.length() - 1);
+    }
+
+    public static void main(String[] args) {
+        String data = "1101011111", crc = remainder(data, "10011");
+        System.out.println(crc);              // → 0010
+        String sent = data + crc;             // the receiver divides again: no remainder means fine
+        System.out.println(remainder(sent, "10011"));                  // → 0000
+        System.out.println(remainder("0" + sent.substring(1), "10011").equals("0000"));   // → false
+    }
+}` } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["Hub vs switch vs router?", "A hub repeats every signal to all. A switch sends frames to the right port by MAC address. A router connects networks and works with IP addresses."],
+    ["How does a switch know where to send a frame?", "It remembers the sender’s MAC address of each incoming frame and its port. Unknown targets go to all ports."],
+    ["CSMA/CD vs CSMA/CA?", "CD stops when it notices a collision, on old Ethernet. CA tries to avoid one, on Wi-Fi."],
+    ["What is the MTU, and what if a packet is larger?", "The largest packet on a link. IPv4 routers may split it, or drop it and report back. In IPv6 only the sender may split."],
+    ["Checksum vs CRC?", "A checksum adds numbers and is cheap in software. A CRC is a polynomial division and finds bursts of errors much better."],
+    ["Why have a checksum in TCP if Ethernet has a CRC?", "The CRC protects only one link. Bits can also flip inside a router. TCP checks from end to end.", 2],
+    ["Small requests work over the VPN, large ones hang. Why?", "Probably the MTU. The tunnel makes room smaller, and the “too big” messages are blocked. Lower the MTU or allow these ICMP messages.", 2] ] } ] } ] },
+
+{ id: "ip", t: "IP, Subnets, NAT & DHCP", gist: "Addresses, how to do subnet sums, and how your laptop gets online.", s: [
+  { h: "Addresses", b: [
+    { tb: { hd: ["", "IPv4", "IPv6"], rows: [
+      ["Length", "32 bits", "128 bits"],
+      ["Looks like", "`192.168.1.10`", "`2001:db8::1`"],
+      ["How many", "About 4.3 billion", "Practically endless"],
+      ["NAT", "Very common", "Usually not needed"] ] } },
+    { p: "**Private** ranges, not reachable from the internet: `10.0.0.0/8`, `172.16.0.0/12` and `192.168.0.0/16`. `127.0.0.1` is your own machine. `0.0.0.0` in a server means “listen on all interfaces”." },
+    { note: "App runs in a container but nobody can reach it? It probably listens on `127.0.0.1`, which is only the inside of the container. Use `0.0.0.0`." } ] },
+  { h: "Subnet sums", b: [
+    { p: "`/26` means the first 26 bits are the network. That leaves 6 bits, so 2⁶ = 64 addresses. Two are reserved (network and broadcast), which leaves **62** for machines." },
+    { cap: "Network, broadcast, hosts", code:
+`class Subnet {
+    static int toInt(String ip) {
+        int n = 0;
+        for (String part : ip.split("\\\\.")) n = n << 8 | Integer.parseInt(part);
+        return n;
+    }
+    static String toText(int n) {
+        return (n >>> 24) + "." + (n >>> 16 & 255) + "." + (n >>> 8 & 255) + "." + (n & 255);
+    }
+    public static void main(String[] args) {
+        int bits = 26, mask = -1 << (32 - bits);
+        int ip = toInt("192.168.1.77");
+        System.out.println(toText(mask));                     // → 255.255.255.192
+        System.out.println(toText(ip & mask));                // → 192.168.1.64
+        System.out.println(toText(ip & mask | ~mask));        // → 192.168.1.127
+        System.out.println((1 << (32 - bits)) - 2);           // → 62
+    }
+}` } ] },
+  { h: "The helpers", b: [
+    { terms: [
+      ["DHCP", "Gives your device an IP address, a gateway and a DNS server when it joins."],
+      ["ARP", "Asks the local network: who has this IP? The answer is a MAC."],
+      ["NAT", "Lets many private machines share one public address by rewriting addresses and ports."],
+      ["ICMP", "Control messages. `ping` and `traceroute` use it."] ] },
+    { flow: ["Discover", "Offer", "Request", "Acknowledge"], cap: "DHCP in four messages: remember DORA" } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["Public vs private IP?", "A public address is unique on the internet. A private one works only inside your network and goes out through NAT."],
+    ["How many machines fit in a /24?", "2⁸ = 256 addresses, minus network and broadcast: 254."],
+    ["What does ARP do?", "It finds the MAC address that belongs to an IP on the local network."],
+    ["How does your laptop get its IP address?", "Through DHCP: discover, offer, request, acknowledge."],
+    ["How does `traceroute` work?", "It sends packets with TTL 1, 2, 3 and so on. Each router that drops one sends back a message, which shows the path."],
+    ["Do two machines talk directly or through the router?", "They compare the network part of their addresses. Same network: directly, with ARP. Different: through the gateway.", 2],
+    ["Why can an address like 10.0.0.5 exist in many companies?", "It is private. Each network uses it inside, and NAT hides it outside. It becomes a problem only when you connect two such networks, for example with VPC peering.", 2] ] } ] } ] },
+
+{ id: "routing", t: "Routing: Finding the Way", gist: "Longest prefix, distance vector and link state, and what traceroute does.", s: [
+  { h: "One hop at a time", b: [
+    { p: "No router knows the full way. Each looks up the target in its table and hands the packet to the next one. If several entries fit, the **longest prefix** wins." },
+    { cap: "Longest prefix match", code:
+`class Routes {
+    record Route(String net, int bits, String next) {}
+
+    static int number(String ip) {
+        int n = 0;
+        for (String part : ip.split("\\\\.")) n = n << 8 | Integer.parseInt(part);
+        return n;
+    }
+    static String next(String ip, List<Route> table) {
+        return table.stream()
+                .filter(r -> r.bits() == 0 || (number(ip) ^ number(r.net())) >>> (32 - r.bits()) == 0)
+                .max(Comparator.comparingInt(Route::bits)).map(Route::next).orElse("no route");
+    }
+
+    public static void main(String[] args) {
+        var table = List.of(new Route("0.0.0.0", 0, "internet"),
+                new Route("10.0.0.0", 8, "office"), new Route("10.1.2.0", 24, "lab"));
+        System.out.println(next("10.1.2.9", table));    // → lab
+        System.out.println(next("10.9.9.9", table));    // → office
+        System.out.println(next("8.8.8.8", table));     // → internet
+    }
+}` },
+    { p: "`0.0.0.0/0` fits everything. It is the **default route**, used when nothing better matches." } ] },
+  { h: "How do routers learn?", b: [
+    { tb: { hd: ["", "Distance vector", "Link state"], rows: [
+      ["Tells", "Its neighbours: my distance to everyone", "Everyone: my links"],
+      ["Calculates with", "Bellman-Ford", "Dijkstra"],
+      ["Weak point", "Slow to notice a broken link (count to infinity)", "Needs more memory and CPU"],
+      ["Example", "RIP", "OSPF"] ] } },
+    { p: "Between companies and providers the internet uses **BGP**. It is a path vector protocol: it picks by policy and by the list of networks on the way, not only by speed." },
+    { terms: [
+      ["Autonomous system", "All networks under one owner, such as a provider, with its own number."],
+      ["Static route", "Typed in by hand. Fine for small networks."],
+      ["Anycast", "Many servers share one IP address, and you reach the nearest. Used by DNS and CDNs."] ] } ] },
+  { h: "TTL, ICMP, ping and traceroute", b: [
+    { p: "Every router lowers the **TTL** by one. At zero it drops the packet and sends an ICMP message back. So a packet can never circle forever." },
+    { flow: ["Send with TTL 1", "First router answers", "Send with TTL 2", "Second router answers", "… until the target"], cap: "This is how traceroute makes each hop visible" },
+    { note: "Stars in the output do not always mean trouble. Many routers just do not answer." } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What does a router do with a packet?", "It lowers the TTL, looks up the longest matching prefix and sends the packet to the next hop in a new frame."],
+    ["Which addresses change on the way?", "MAC addresses change at each hop. IP addresses stay the same, unless there is NAT."],
+    ["How does traceroute work?", "It sends packets with TTL 1, 2, 3 and so on. Each router where the TTL ends answers and shows its address."],
+    ["Routing vs switching?", "Switching moves frames inside one network by MAC. Routing moves packets between networks by IP."],
+    ["Distance vector vs link state?", "Distance vector knows only what neighbours say. Link state gives each router the full map, so it reacts faster.", 2],
+    ["What is count to infinity?", "After a broken link, two routers keep believing each other and the distance grows step by step. A maximum of 16 and split horizon limit it.", 2],
+    ["What is BGP, and what happens if it goes wrong?", "It tells networks how to reach each other. If a company withdraws its routes by mistake, its servers run but nobody can reach them.", 2] ] } ] } ] },
+
+{ id: "tcp", g: "Transport", t: "TCP in Depth", gist: "Handshake, closing, flow control and congestion control.", s: [
+  { h: "Open and close", b: [
+    { flow: ["SYN", "SYN + ACK", "ACK"], cap: "Open: three messages, one round trip before you can send" },
+    { flow: ["FIN", "ACK", "FIN", "ACK"], cap: "Close: each side closes its own direction" },
+    { p: "Why three? Each side must send its starting number **and** know that the other got it. Two messages would leave the server unsure." } ] },
+  { h: "How it stays reliable", b: [
+    { terms: [
+      ["Sequence number", "The position of a byte in the stream, so data can be put in order."],
+      ["Acknowledgement", "Tells the sender what arrived and what is expected next."],
+      ["Retransmission", "Send again after a timeout, or after three equal replies in a row."],
+      ["Checksum", "Finds damaged data."],
+      ["Flow control", "The receiver says how much room it has, so it is not flooded."],
+      ["Congestion control", "The sender slows down so the **network** is not flooded."] ] },
+    { p: "Congestion control starts small and doubles each round trip (**slow start**). Later it grows gently, and on loss it backs off. So a new connection is slow at first, which is one reason to **reuse** connections." } ] },
+  { h: "TIME_WAIT and CLOSE_WAIT", b: [
+    { tb: { hd: ["State", "Who", "Many of them means"], rows: [
+      ["TIME_WAIT", "The side that closed first. Waits (60 s on Linux) for late packets", "Many short connections. Use a pool or keep-alive"],
+      ["CLOSE_WAIT", "The other side closed, your program did not", "A **bug**: your code forgets `close()`"] ] } },
+    { note: "This table is a favourite for experienced candidates. TIME_WAIT is normal. CLOSE_WAIT that keeps growing is a leak." } ] },
+  { h: "TCP or UDP", b: [
+    { tb: { hd: ["", "TCP", "UDP"], rows: [
+      ["Connection", "Yes, handshake", "No"],
+      ["Order and delivery", "Guaranteed while connected", "Not guaranteed"],
+      ["Header", "20 bytes or more", "8 bytes"],
+      ["Used by", "HTTP/1.1, HTTP/2, databases, SSH", "DNS, video calls, games, HTTP/3 (QUIC)"] ] } } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["Explain the three-way handshake.", "Client sends SYN with its starting number. Server answers SYN + ACK with its own. Client sends ACK. Now both know the other can hear them."],
+    ["TCP vs UDP?", "TCP is ordered and reliable, with a connection. UDP is only “send and hope”: smaller, faster to start, no guarantee."],
+    ["Flow control vs congestion control?", "Flow control protects the receiver. Congestion control protects the network between them."],
+    ["Why does closing take four messages?", "Each direction closes on its own. One side may finish sending while the other still has data."],
+    ["What uses UDP and why?", "Video calls and games: a late packet is useless, so sending it again makes no sense. DNS: one small question, one small answer."],
+    ["You see thousands of CLOSE_WAIT. What now?", "Your application is not closing sockets after the other side did. Look for HTTP clients or streams without try-with-resources.", 2],
+    ["What is head-of-line blocking?", "In TCP, one lost packet holds back everything after it, even data of other HTTP/2 streams. QUIC handles each stream on its own.", 2],
+    ["What is a SYN flood?", "An attacker sends many SYNs and never finishes. The server fills up with half-open connections. SYN cookies help, because the server keeps nothing until the final ACK.", 2] ] } ] } ] },
+
+{ id: "reliable", t: "Sliding Window & Lost Packets", gist: "Stop-and-wait, Go-Back-N and Selective Repeat, with the sums.", s: [
+  { h: "From slow to fast", b: [
+    { tb: { hd: ["", "Stop-and-wait", "Go-Back-N", "Selective Repeat"], rows: [
+      ["On the way at once", "1", "N", "N"],
+      ["Receiver keeps early packets", "No", "No", "Yes"],
+      ["After a loss, send again", "That one", "That one and **all after it**", "Only that one"],
+      ["ACK", "For each", "Cumulative", "For each"],
+      ["Largest window with k-bit numbers", "1", "2^k − 1", "2^(k−1)"] ] } },
+    { p: "TCP is a mix: cumulative ACKs, but the receiver keeps early packets, and with **SACK** it tells exactly what is missing." } ] },
+  { h: "Why waiting is so slow", b: [
+    { cap: "Link: 100 Mbit/s, round trip 40 ms, packets of 1,250 bytes", code:
+`double bits = 1_250 * 8;                               // one packet
+double sendMs = bits / 100_000_000 * 1_000;            // time to put it on the wire
+double roundTripMs = 40;
+double used = sendMs / (sendMs + roundTripMs);
+System.out.printf("%.2f%%%n", used * 100);             // → 0.25%
+
+double inFlight = 100_000_000 / 8.0 * 0.040;           // bandwidth × delay
+System.out.println((int) (inFlight / 1_000) + " KB");  // → 500 KB` },
+    { p: "Stop-and-wait uses a quarter of one percent of the line. To fill it, 500 KB must be on the way at once. That is the **bandwidth-delay product**, and it is the window you need." } ] },
+  { h: "Go-Back-N, step by step", b: [
+    { cap: "Window 4, packet 2 is lost once", code:
+`class GoBackN {
+    static List<Integer> sent(int packets, int window, int lostOnce) {
+        var log = new ArrayList<Integer>();
+        boolean lost = false;
+        for (int base = 0; base < packets; ) {
+            int ok = base;                                   // next one the receiver wants
+            for (int i = base; i < Math.min(base + window, packets); i++) {
+                log.add(i);
+                if (i == lostOnce && !lost) lost = true;     // gone
+                else if (i == ok) ok++;                      // in order: accepted
+            }                                                // anything else is thrown away
+            base = ok;
+        }
+        return log;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(sent(6, 4, 2));    // → [0, 1, 2, 3, 2, 3, 4, 5]
+    }
+}` },
+    { note: "Packet 3 arrived the first time, but had to be sent again. Selective Repeat would have kept it. (This sends a full window per round. A real one slides with each ACK.)" } ] },
+  { h: "How does TCP notice a loss?", b: [
+    { terms: [
+      ["Retransmission timeout", "No answer for too long. Slow, and it cuts the speed down hard."],
+      ["Fast retransmit", "Three duplicate ACKs arrive, so the missing piece is sent at once."],
+      ["Cumulative ACK", "“I have everything up to here.”"],
+      ["Head-of-line blocking", "One missing piece holds back everything behind it."] ] } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["Go-Back-N vs Selective Repeat?", "After a loss, Go-Back-N sends the lost packet and all after it. Selective Repeat sends only the lost one, but the receiver needs a buffer."],
+    ["What is a sliding window?", "The sender may have several unconfirmed packets on the way. Each confirmation moves the window forward."],
+    ["Why do packets need sequence numbers?", "To put them in order, to notice a missing one, and to throw away one that arrives twice."],
+    ["What is the bandwidth-delay product?", "Bandwidth times round trip time: how much data must be on the way to fill the line."],
+    ["Why must the Selective Repeat window be at most half of the numbers?", "Otherwise the receiver cannot tell a new packet from an old one that was sent again.", 2],
+    ["A copy between two continents is slow on a fast line. Why?", "The long round trip. The window is too small for the bandwidth-delay product, or loss keeps shrinking it. Use bigger buffers or several connections.", 2] ] } ] } ] },
+
+{ id: "sockets", t: "Ports, Sockets & Connections", gist: "What identifies a connection, common ports, and pools.", s: [
+  { h: "The words", b: [
+    { terms: [
+      ["Port", "A number from 0 to 65,535 that says which program on the machine."],
+      ["Socket", "One end of a connection, as your program sees it."],
+      ["Ephemeral port", "A temporary number the client gets for its side."],
+      ["Backlog", "The queue of new connections that wait to be accepted."] ] },
+    { p: "A TCP connection is identified by **four things**: source IP, source port, destination IP, destination port. So one server on port 443 can have hundreds of thousands of clients at once." } ] },
+  { h: "Ports to know", b: [
+    { tb: { hd: ["Port", "Service"], rows: [
+      ["22", "SSH"], ["25, 587", "SMTP (mail)"], ["53", "DNS"], ["80, 443", "HTTP, HTTPS"], ["3306", "MySQL"], ["5432", "PostgreSQL"], ["6379", "Redis"], ["9092", "Kafka"], ["27017", "MongoDB"] ] } } ] },
+  { h: "A tiny server", b: [
+    { cap: "Echo over TCP", code:
+`class Echo {
+    static int start() throws IOException {
+        var server = new ServerSocket(0);                       // 0: any free port
+        Thread.ofVirtual().start(() -> {
+            while (true) {
+                try {
+                    Socket s = server.accept();                 // waits for a client
+                    Thread.ofVirtual().start(() -> answer(s));
+                } catch (IOException e) { return; }
+            }
+        });
+        return server.getLocalPort();
+    }
+
+    static void answer(Socket s) {
+        try (s; var in = new BufferedReader(new InputStreamReader(s.getInputStream()));
+             var out = new PrintWriter(s.getOutputStream(), true)) {
+            for (String line; (line = in.readLine()) != null; ) out.println("echo " + line);
+        } catch (IOException e) { /* client went away */ }
+    }
+
+    public static void main(String[] args) throws IOException {
+        try (var s = new Socket("localhost", start());
+             var out = new PrintWriter(s.getOutputStream(), true);
+             var in = new BufferedReader(new InputStreamReader(s.getInputStream()))) {
+            out.println("hi");
+            System.out.println(in.readLine());                  // → echo hi
+        }
+    }
+}` } ] },
+  { h: "Two timeouts", b: [
+    { tb: { hd: ["Timeout", "Means", "Typical cause"], rows: [
+      ["Connect", "No answer to SYN", "Firewall drops it, wrong IP, host is down"],
+      ["Read", "Connected, but no data came in time", "The server is slow"] ] } },
+    { p: "**Connection refused** is different again: the machine answered at once that nobody listens on that port." } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["Port vs socket?", "A port is a number. A socket is an endpoint your program uses, made of IP, port and protocol."],
+    ["Can two programs listen on the same port?", "Not normally on the same address and protocol. But TCP 53 and UDP 53 can be used at the same time."],
+    ["How can one server port serve thousands of clients?", "Each connection also has the client’s IP and port, so every one is unique."],
+    ["Connection refused vs timed out?", "Refused: the machine is there but nothing listens. Timed out: no answer at all, often a firewall."],
+    ["Why use a connection pool?", "Opening costs round trips for TCP, TLS and login. A pool keeps connections ready and also limits how many you open.", 2],
+    ["A client cannot open more connections to one server. Why?", "It ran out of ephemeral ports, often because thousands sit in TIME_WAIT. Reuse connections.", 2] ] } ] } ] },
+
+{ id: "realtime", t: "UDP, QUIC, WebSocket & SSE", gist: "What to use when a normal request and answer is not enough.", s: [
+  { h: "UDP is not “bad TCP”", b: [
+    { p: "UDP adds only ports and a checksum to IP. No handshake, no order, no second try. That is exactly what you want when **late is worse than lost**: calls, games, live video. DNS uses it because one question and one answer fit into two packets." },
+    { cap: "Send and receive with UDP", code:
+`class Udp {
+    public static void main(String[] args) throws Exception {
+        try (var server = new java.net.DatagramSocket(0); var client = new java.net.DatagramSocket()) {
+            byte[] hello = "ping".getBytes();
+            client.send(new java.net.DatagramPacket(hello, hello.length,
+                    java.net.InetAddress.getLoopbackAddress(), server.getLocalPort()));   // no connect
+            var box = new java.net.DatagramPacket(new byte[100], 100);
+            server.setSoTimeout(2_000);
+            server.receive(box);                                                          // one whole message
+            System.out.println(new String(box.getData(), 0, box.getLength()));   // → ping
+        }
+    }
+}` },
+    { p: "One `send` is one message. TCP is different: it is a **stream** of bytes, so you must mark the end of each message yourself." } ] },
+  { h: "QUIC: the base of HTTP/3", b: [
+    { ul: ["Built on UDP, inside the app and not in the kernel.", "Connection and TLS in **one** round trip, zero when you come back.", "Many streams: a lost packet stops only its own stream.", "The connection has an ID, so it survives a change from Wi-Fi to mobile."] } ] },
+  { h: "The server has news. How does the browser get it?", b: [
+    { tb: { hd: ["", "Polling", "Long polling", "SSE", "WebSocket"], rows: [
+      ["How", "Ask every few seconds", "Server holds the request until there is news", "One open answer that never ends", "One open connection, both ways"],
+      ["Direction", "Client asks", "Client asks", "Server to client", "Both"],
+      ["Reconnects alone", "Not needed", "Your code", "Yes, built in", "Your code"],
+      ["Good for", "Rare changes", "Old systems", "Feeds, progress, AI answers", "Chat, games, shared editing"] ] } },
+    { cap: "A WebSocket starts as HTTP", l: "http", code:
+`GET /chat HTTP/1.1
+Host: example.com
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Key: dGhlIHNhbXBsZSBub25jZQ==
+Sec-WebSocket-Version: 13
+
+HTTP/1.1 101 Switching Protocols
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Accept: s3pPLMBiTxaQ9kYGzzhZRbK+xOo=` },
+    { p: "The server proves that it understood: SHA-1 of the key plus a fixed text, in Base64." } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["When do you choose UDP?", "When speed matters more than every packet: calls, games, live video, DNS. Or when you build your own rules on top, like QUIC."],
+    ["WebSocket vs HTTP?", "HTTP is ask and answer. A WebSocket stays open, and both sides can send at any time."],
+    ["SSE vs WebSocket?", "SSE is one way, plain HTTP and reconnects by itself. WebSocket goes both ways and needs more care."],
+    ["Can UDP be reliable?", "Yes, if the app adds numbers, confirmations and retries. QUIC does that."],
+    ["Why was HTTP/3 not built on TCP?", "TCP sees one stream of bytes, so one lost packet blocks all requests. And TCP lives in kernels and routers and is hard to change.", 2],
+    ["What makes WebSockets hard to scale?", "Connections stay open on one server. You need sticky balancing, a message broker between servers, heartbeats and a plan for everyone reconnecting at once.", 2] ] } ] } ] },
+
+{ id: "dns", g: "The web", t: "DNS Step by Step", gist: "How a name becomes an address, record types and TTL.", s: [
+  { h: "The lookup", b: [
+    { flow: ["Browser cache", "OS cache and hosts file", "Resolver (your ISP or 8.8.8.8)", "Root", ".com server", "example.com server", "IP address"], cap: "The resolver does the walking and remembers the answer" },
+    { tb: { hd: ["", "Recursive", "Iterative"], rows: [
+      ["Who asks", "You ask the resolver", "The resolver asks root, .com, and so on"],
+      ["Answer", "The final result", "“I don’t know, ask that one”"] ] } } ] },
+  { h: "Record types", b: [
+    { tb: { hd: ["Record", "Holds"], term: true, k: "Which DNS record?", rows: [
+      ["A", "An IPv4 address"],
+      ["AAAA", "An IPv6 address"],
+      ["CNAME", "Another name: this is only an alias"],
+      ["MX", "Where to deliver mail"],
+      ["TXT", "Free text, used to prove ownership and for SPF"],
+      ["NS", "Which servers are responsible for the zone"] ] } } ] },
+  { h: "TTL", b: [
+    { p: "The TTL says how long others may keep the answer. High: fewer questions, but changes spread slowly. Before you move a server, **lower the TTL a day earlier**, move, then raise it again." },
+    { cap: "Ask it yourself", l: "sh", code:
+`dig example.com +short          # only the address
+dig example.com MX              # mail servers
+dig +trace example.com          # the full walk from the root` } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What is DNS?", "The phone book of the internet. It turns names such as example.com into IP addresses."],
+    ["What happens in a DNS lookup?", "Caches first. Then the resolver asks a root server, the .com server and the server of the domain, and caches the answer."],
+    ["A record vs CNAME?", "A holds an IP address. CNAME holds another name, which is then looked up."],
+    ["Does DNS use TCP or UDP?", "UDP for most questions. TCP for large answers and zone transfers. There is also DNS over HTTPS."],
+    ["You changed a record but some users still see the old site. Why?", "Their resolver, OS or browser still has the old answer until its TTL ends.", 2],
+    ["Is DNS good for failover?", "Only partly. Caches keep the old address for a while, and some clients ignore the TTL. A load balancer or anycast reacts faster.", 2],
+    ["Why can a CNAME be a problem at the root of a domain?", "example.com itself must have NS and SOA records, and a CNAME may not stand beside others. Providers offer ALIAS or flattening instead.", 2] ] } ] } ] },
+
+{ id: "https", t: "HTTPS & TLS", gist: "Symmetric and public keys, certificates, and the handshake.", s: [
+  { h: "Three promises", b: [
+    { ul: ["**Private:** nobody on the way can read it.", "**Unchanged:** a change is noticed.", "**Real:** you are talking to the true server, proved by a certificate."] },
+    { tb: { hd: ["", "Symmetric", "Asymmetric"], rows: [
+      ["Keys", "One shared secret", "A public and a private one"],
+      ["Speed", "Fast", "Slow"],
+      ["Used in TLS for", "All the data", "Proving identity and agreeing on the secret"],
+      ["Examples", "AES, ChaCha20", "RSA, ECDSA, X25519"] ] } } ] },
+  { h: "The TLS 1.3 handshake", b: [
+    { flow: ["Client: hello, key share", "Server: key share, certificate, signature", "Client checks the certificate", "Both compute the same secret", "Encrypted data"], cap: "One round trip. TLS 1.2 needed two" },
+    { p: "The secret itself is **never sent**. Both sides compute it from the exchanged parts (Diffie-Hellman). New parts are used each time, so stealing the server’s key later does not open old traffic. That is **forward secrecy**." } ] },
+  { h: "Why trust a certificate?", b: [
+    { flow: ["example.com certificate", "signed by an intermediate", "signed by a root", "Root is in your OS or browser"], cap: "The chain of trust" },
+    { terms: [
+      ["Certificate authority", "A company your browser trusts to check who owns a domain and sign for it."],
+      ["Digital signature", "Made with the private key, checked with the public one. Proves who made it and that nothing changed."],
+      ["Hash", "A fixed-size fingerprint. You cannot go back from it to the data."],
+      ["mTLS", "Both sides show a certificate, not only the server."] ] } ] },
+  { h: "Three things people mix up", b: [
+    { tb: { hd: ["", "Can be reversed", "Use for"], rows: [
+      ["Encoding (Base64)", "By anyone", "Moving bytes as text. **Not** security"],
+      ["Encryption (AES)", "With the key", "Keeping data secret"],
+      ["Hashing (SHA-256, bcrypt)", "No", "Checking files, storing passwords (only slow ones such as bcrypt or Argon2)"] ] } } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["HTTP vs HTTPS?", "HTTPS is HTTP inside TLS: encrypted, protected from changes, and the server proves who it is. Port 443 instead of 80."],
+    ["Symmetric vs asymmetric encryption?", "Symmetric uses one key and is fast. Asymmetric uses a pair and is slow. TLS uses the second to agree on a key for the first."],
+    ["What does a certificate contain?", "The domain, its public key, who signed it, the valid dates and the signature."],
+    ["Encoding vs encryption vs hashing?", "Encoding is only another format. Encryption can be undone with a key. Hashing cannot be undone."],
+    ["Can someone on public Wi-Fi read HTTPS traffic?", "Not the content. They can see the IP address and usually the name of the site, but not the path or data."],
+    ["Can you use the public key to decrypt what the public key encrypted?", "No. Only the private key can."],
+    ["What is forward secrecy?", "Each session uses fresh keys. If the server’s private key is stolen later, recorded traffic stays safe.", 2],
+    ["Works in the browser, but Java says `PKIX path building failed`. Why?", "Java cannot build the chain. Often the server does not send its intermediate certificate, which browsers can fetch themselves. Fix the server, never switch the check off.", 2] ] } ] } ] },
+
+{ id: "httpdeep", t: "HTTP, Cookies & Versions", gist: "What a request looks like, how state is kept, and HTTP/1.1 to 3.", s: [
+  { h: "A request and its answer", b: [
+    { cap: "Raw HTTP", l: "http", code:
+`GET /books/42 HTTP/1.1
+Host: shop.example
+Accept: application/json
+Cookie: sid=9f3a
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+Cache-Control: max-age=60
+ETag: "v7"
+
+{"id": 42, "title": "Clean Code"}` },
+    { p: "HTTP is **stateless**: the server does not remember the last request. A cookie or token brings the memory back each time." } ] },
+  { h: "Cookies", b: [
+    { tb: { hd: ["Flag", "Effect"], term: true, k: "Which cookie flag?", rows: [
+      ["HttpOnly", "JavaScript cannot read it, which limits the damage of XSS"],
+      ["Secure", "Sent only over HTTPS"],
+      ["SameSite", "Limits sending it with requests that come from other websites, against CSRF"],
+      ["Max-Age", "How many seconds it lives"] ] } },
+    { tb: { hd: ["", "Cookie", "localStorage", "sessionStorage"], rows: [
+      ["Size", "About 4 KB", "About 5 MB", "About 5 MB"],
+      ["Sent to the server", "Automatically", "No", "No"],
+      ["Ends", "At its date", "Never by itself", "When the tab closes"] ] } } ] },
+  { h: "HTTP caching", b: [
+    { flow: ["Browser has a copy", "Fresh? Use it, no request", "Too old? Ask with If-None-Match", "304: still good", "or 200: here is the new one"], cap: "Cache-Control decides how long, ETag decides if it changed" },
+    { note: "`no-cache` means “ask before using it”. `no-store` means “do not keep it at all”. Many candidates mix them up." } ] },
+  { h: "Versions", b: [
+    { tb: { hd: ["", "HTTP/1.1", "HTTP/2", "HTTP/3"], rows: [
+      ["Runs on", "TCP", "TCP", "QUIC over UDP"],
+      ["Many requests at once", "Several connections", "Streams in one connection", "Streams in one connection"],
+      ["A lost packet stops", "That connection", "All streams", "Only its own stream"],
+      ["Headers", "Plain text", "Compressed", "Compressed"] ] } } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What does stateless mean?", "Each request carries everything the server needs. The server keeps no memory of the last one."],
+    ["Cookie vs session?", "The session data is on the server. The cookie in the browser holds only its ID."],
+    ["GET vs POST?", "GET reads, can be cached and bookmarked, and should change nothing. POST sends data in the body and usually creates something."],
+    ["401 vs 403?", "401: I don’t know who you are. 403: I know you, but you may not do this."],
+    ["What is keep-alive?", "The TCP connection stays open for more requests, so you skip the handshake. It is the default since HTTP/1.1."],
+    ["301 vs 302?", "301 is permanent and browsers remember it. 302 is temporary. Use 308 and 307 if the method must stay the same."],
+    ["`no-cache` vs `no-store`?", "`no-cache` may keep a copy but must check it each time. `no-store` must not save it.", 2],
+    ["Why does HTTP/3 use UDP?", "To build its own reliable streams, so one lost packet does not stop the others. It also joins the connection and TLS setup into one round trip.", 2] ] } ] } ] },
+
+{ id: "url", t: "What Happens When You Type a URL", gist: "The most asked network question, with a short and a long answer.", s: [
+  { h: "The 30-second answer", b: [
+    { flow: ["Read the URL", "DNS", "TCP", "TLS", "HTTP request", "Load balancer", "App and database", "Response", "Browser draws"], cap: "Say this first. Then ask: “Which part should I go deeper into?”" } ] },
+  { h: "The long answer", b: [
+    { ol: ["The browser checks: is it a URL or a search? Is there a rule to use HTTPS only (HSTS)?", "It looks in its own cache. A fresh copy means no request at all.", "**DNS** turns the name into an IP address.", "Different network, so the packet goes to the gateway. **ARP** finds its MAC address.", "**TCP** handshake, then **TLS** handshake. With HTTP/3, QUIC does both at once.", "The browser sends `GET /` with headers and cookies.", "A CDN or load balancer receives it and passes it to an app server.", "The app checks the login, asks the cache or database, and builds the answer.", "The browser reads the HTML and builds the DOM. CSS builds the CSSOM. Both give the render tree.", "Layout, paint. Scripts run and may load more data."] } ] },
+  { h: "Where can it be slow?", b: [
+    { tb: { hd: ["You see", "Look at"], rows: [
+      ["Long wait before anything", "DNS, distance, TLS"],
+      ["High time to first byte", "The server: slow query, no cache"],
+      ["Fast HTML, slow picture", "Big images or scripts, no CDN"],
+      ["Only the first visit is slow", "Handshakes and empty caches"] ] } },
+    { cap: "Measure each step", l: "sh", code:
+`curl -s -o /dev/null https://example.com -w '
+dns     %{time_namelookup}
+tcp     %{time_connect}
+tls     %{time_appconnect}
+first   %{time_starttransfer}
+total   %{time_total}
+'` } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What happens when you type a URL and press Enter?", "DNS gives the IP. TCP and TLS set up a safe connection. The browser sends an HTTP request. A server answers, and the browser builds and draws the page."],
+    ["Where does caching happen on that path?", "Browser, OS (DNS), CDN, reverse proxy, application cache and the database’s own memory."],
+    ["Why are scripts put at the end or marked `defer`?", "A normal script stops the browser from reading more HTML. `defer` downloads it in parallel and runs it after the HTML is read."],
+    ["The site opens for you but not for a user in another country. How do you check?", "Ask for the exact error. Compare DNS answers, then connection, TLS and status. Then look at the CDN location, geo rules and firewall.", 2],
+    ["Time to first byte is 2 seconds. What do you do?", "Find out whether it is the network or the server, with `curl -w`. If it is the server, use traces and the slow query log, then add an index or a cache.", 2] ] } ] } ] },
+
+{ id: "netsecurity", g: "In practice", t: "Network Attacks & Defences", gist: "What attackers do at each layer, and what stops them.", s: [
+  { h: "Attack and defence", b: [
+    { tb: { hd: ["Attack", "What happens", "Defence"], rows: [
+      ["Sniffing", "Someone reads traffic on the same Wi-Fi", "TLS everywhere"],
+      ["Man in the middle", "Someone sits between and changes data", "Certificates, HSTS"],
+      ["ARP spoofing", "“I am the router”, says a laptop in your network", "Checks in the switch, TLS"],
+      ["DNS spoofing", "A false address for a real name", "DNSSEC, DNS over HTTPS, TLS"],
+      ["SYN flood", "Thousands of half-open connections", "SYN cookies"],
+      ["DDoS", "Too much traffic from many machines", "CDN, scrubbing service, rate limits"],
+      ["Replay", "A recorded request is sent again", "Time stamp and one-time number"] ] } },
+    { note: "TLS does not stop ARP or DNS spoofing itself. But the attacker has no valid certificate for the name, so the browser refuses." } ] },
+  { h: "Walls and tunnels", b: [
+    { terms: [
+      ["Stateless firewall", "Looks at each packet alone: address, port, protocol."],
+      ["Stateful firewall", "Knows open connections, so answers to your own requests may come in."],
+      ["WAF", "Reads HTTP and blocks patterns such as SQL injection."],
+      ["VPN", "An encrypted tunnel, so a remote laptop acts as if it were in the office network."],
+      ["DMZ", "A zone between internet and inner network, for public servers."],
+      ["Bastion host", "The one guarded machine through which admins reach the others."] ] } ] },
+  { h: "Sign a request against replay", b: [
+    { cap: "HMAC over time and body", code:
+`class Signed {
+    static String sign(String secret, String time, String body) throws Exception {
+        var mac = javax.crypto.Mac.getInstance("HmacSHA256");
+        mac.init(new javax.crypto.spec.SecretKeySpec(secret.getBytes(), "HmacSHA256"));
+        return HexFormat.of().formatHex(mac.doFinal((time + "." + body).getBytes()));
+    }
+    static boolean ok(String secret, long now, String time, String body, String signature) throws Exception {
+        if (Math.abs(now - Long.parseLong(time)) > 300) return false;           // older than 5 minutes
+        return java.security.MessageDigest.isEqual(                             // same time for every wrong guess
+                sign(secret, time, body).getBytes(), signature.getBytes());
+    }
+
+    public static void main(String[] args) throws Exception {
+        String s = sign("key", "1000", "pay 50");
+        System.out.println(ok("key", 1010, "1000", "pay 50", s));    // → true
+        System.out.println(ok("key", 1010, "1000", "pay 90", s));    // → false
+        System.out.println(ok("key", 9999, "1000", "pay 50", s));    // → false
+    }
+}` },
+    { p: "Payment companies sign their webhooks in a similar way. Inside the five minutes, also remember event IDs that you have already seen." } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["What is a man-in-the-middle attack?", "Someone sits between two sides and reads or changes the data. TLS stops it, because the attacker cannot show a valid certificate."],
+    ["DoS vs DDoS?", "DoS comes from one source and is easy to block. DDoS comes from many at once."],
+    ["Firewall vs WAF?", "A firewall filters by address, port and connection. A WAF looks inside HTTP requests."],
+    ["What does a VPN protect, and what not?", "It hides traffic up to the VPN server. After that it is normal traffic, and the VPN owner can see where you go."],
+    ["How do SYN cookies work?", "The server stores nothing for a half-open connection. It puts the needed data into its sequence number and checks it when the last ACK comes.", 2],
+    ["Is the inner network safe without TLS?", "Do not assume it. One hacked machine could read everything. Zero trust means: check and encrypt every connection.", 2] ] } ] } ] },
+
+{ id: "netdebug", t: "Debug a Network Problem", gist: "What each error means, and the order in which to look.", s: [
+  { h: "The error tells you where", b: [
+    { tb: { hd: ["You see", "It means", "Look at"], rows: [
+      ["Could not resolve host", "No address for this name", "DNS, spelling"],
+      ["Connection refused", "Machine reached, nobody listens on the port", "Is the app running? Right port?"],
+      ["Connection timed out", "No answer at all", "Firewall, security group, wrong address"],
+      ["Connection reset", "The other side cut it", "App crash, idle timeout of a proxy"],
+      ["Certificate error", "Expired, wrong name or unknown issuer", "Certificate, clock"],
+      ["502", "The proxy got a broken answer", "App behind it crashed"],
+      ["503", "No healthy server, or too busy", "Health checks, load"],
+      ["504", "The app behind the proxy was too slow", "Slow query, timeouts"] ] } },
+    { note: "**Refused** is quick and means “you got there”. **Timed out** is slow and usually means that something drops your packets." } ] },
+  { h: "From bottom to top", b: [
+    { cap: "Terminal", l: "sh", code:
+`dig +short api.example.com            # 1. does the name have an address?
+ping -c 3 api.example.com             # 2. can I reach it? (ping may be blocked)
+nc -vz api.example.com 443            # 3. is the port open?
+openssl s_client -connect api.example.com:443 -servername api.example.com   # 4. TLS
+curl -v https://api.example.com/health    # 5. HTTP
+sudo tcpdump -n host 203.0.113.7      # last step: look at the packets` } ] },
+  { h: "Where does the time go?", b: [
+    { cap: "curl shows each phase", l: "sh", code:
+`curl -s -o /dev/null -w 'dns %{time_namelookup}
+tcp %{time_connect}
+tls %{time_appconnect}
+first byte %{time_starttransfer}
+total %{time_total}
+' https://example.com` },
+    { tb: { hd: ["Long gap", "Likely cause"], rows: [
+      ["Before dns", "Slow resolver"],
+      ["dns to tcp", "Server is far away, or packets get lost"],
+      ["tcp to tls", "TLS handshake: one or two more round trips"],
+      ["tls to first byte", "**Your application** is slow"],
+      ["First byte to total", "Large answer or thin line"] ] } } ] },
+  { h: "Interview questions", b: [ { qa: [
+    ["`curl` hangs for a long time and then fails. What does that tell you?", "Nothing answered, so packets are dropped on the way: a firewall, a security group or a wrong address. A closed port would have failed at once."],
+    ["502 vs 503 vs 504?", "502: bad answer from the app behind the proxy. 503: nobody available. 504: the app took too long."],
+    ["A website does not open. How do you check?", "Only me or everybody? Then DNS, reachability, port, TLS, HTTP, and last the logs of the app."],
+    ["Ping works but the site does not. Why?", "Ping only shows that the machine is reachable. The port may be closed, the app down or the certificate bad."],
+    ["The API works from your laptop but not from the server. What do you check?", "DNS on the server, its outgoing firewall rules, proxy settings, its certificate store and whether the API allows its IP address.", 2],
+    ["Now and then a request fails with “connection reset”. What could it be?", "An idle connection from the pool that the other side has already closed. Make the pool’s idle time shorter than the server’s, and retry safe requests once.", 2] ] } ] } ] },
+];
+
+// Quiz questions of their own: { topic id: [[question, right answer, wrong, wrong, wrong]] }.
+const QUIZ = {
+url: [["What usually comes first after you type an address?", "Looking in caches, then DNS", "The TLS handshake", "The HTTP request", "Building the page"],
+  ["In which order?", "DNS, TCP, TLS, HTTP", "TCP, DNS, HTTP, TLS", "TLS, TCP, DNS, HTTP", "HTTP, DNS, TCP, TLS"],
+  ["The page loads but looks unstyled. What most likely failed?", "The request for the CSS file", "The DNS lookup of the page", "The TCP handshake of the page", "The login"]],
+netdebug: [["“Connection refused” most likely means…", "the machine answers but nothing listens on that port", "a firewall drops the packets", "DNS has no entry", "the certificate expired"],
+  ["The proxy waited too long for the app. Which status?", "504", "502", "503", "404"],
+  ["In curl’s timing, a long gap between TLS and the first byte points to…", "a slow application", "a slow DNS server", "a long distance", "a large answer"],
+  ["Which command only asks for the address of a name?", "dig", "nc", "tcpdump", "curl"]],
+realtime: [["Live progress from server to browser, one way only. Simplest choice?", "SSE", "WebSocket", "UDP", "Polling every 10 ms"],
+  ["Which status code starts a WebSocket?", "101", "200", "301", "426"],
+  ["What does QUIC run on?", "UDP", "TCP", "ICMP", "HTTP/2"],
+  ["Which one keeps message borders?", "UDP", "TCP", "Both", "Neither"]],
+};
+
+// Topic map: [category, { where: "topic|topic" }]. "hld#caching" points to the topic caching in the hld guide, no # means this guide.
+const MAP = [
+["Links and addresses", { layers: "OSI model|TCP/IP model|Encapsulation", datalink: "Switch and MAC|CSMA/CD and CSMA/CA|CRC and checksum|MTU|VLAN", ip: "IPv4 vs IPv6|Subnetting|NAT|DHCP|ARP", routing: "Longest prefix match|OSPF, RIP and BGP|TTL|traceroute" }],
+["Transport", { tcp: "Three-way handshake|TCP vs UDP|Flow control|Congestion control|TIME_WAIT", reliable: "Stop-and-wait|Go-Back-N|Selective Repeat|Bandwidth-delay product", sockets: "Ports|Sockets|Connection pool|Timeouts", realtime: "UDP|QUIC|WebSocket|SSE and long polling" }],
+["The web", { dns: "DNS lookup|Record types|TTL", https: "TLS handshake|Certificates|Symmetric vs asymmetric|Hashing vs encryption", httpdeep: "HTTP methods and codes|Cookies|HTTP caching|HTTP/1.1, 2 and 3", url: "What happens when you type a URL", "hld#apis": "REST, gRPC and GraphQL" }],
+["Security", { netsecurity: "Man in the middle|DDoS and SYN flood|Firewall and WAF|VPN", "java#websecurity": "XSS and SQL injection", "spring-boot#jwt": "JWT and OAuth2", "spring-boot#security": "CORS and CSRF" }],
+["Networks in real systems", { netdebug: "Refused vs timed out|502, 503, 504|dig, curl, tcpdump", "hld#loadbalancing": "Load balancers", "hld#edge": "CDN and proxies", "microservices#failures": "Timeouts and retries", "os#io": "Blocking I/O and epoll", "os#ipc": "Talking between processes" }],
+];
+
+const TITLES = {"hld#apis": "APIs & Real-Time", "hld#edge": "CDN, Proxies & API Gateway", "hld#loadbalancing": "Load Balancing & Autoscaling", "java#websecurity": "XSS, Injection & API Attacks", "microservices#failures": "Timeouts, Retries & Breakers in Code", "os#io": "Blocking, Non-blocking & epoll", "os#ipc": "Talking Between Processes", "spring-boot#jwt": "JWT & OAuth2", "spring-boot#security": "Spring Security Basics"};   // topic names in the other guides
+// ---------- helpers ----------
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/`(.+?)`/g, "<code>$1</code>");
+const plain = s => String(s).replace(/\*\*|`/g, "");
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+                set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const root = document.documentElement, stage = $("#stage"), side = $("#side"), q = $("#q");
+T.forEach((t, i) => { t.i = i; t.h = (212 + i * 47) % 360; });
+
+const LANG = {                                        // tiny highlighters: [comments, text, numbers, special, keywords]
+  java: [/\/\/[^\n]*|\/\*[\s\S]*?\*\//, /"""[\s\S]*?"""|"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)'/, /\b\d[\d_]*(?:\.\d+)?L?\b/, /@(?!interface)[A-Z]\w*/,
+         /@interface\b|\b(?:abstract|boolean|break|case|catch|class|continue|default|do|double|else|enum|extends|false|final|finally|for|if|implements|import|instanceof|int|interface|long|new|null|package|private|protected|public|record|return|static|super|switch|this|throw|throws|true|try|var|void|while)\b/],
+  prop: [/(?:^|(?<=\s))#[^\n]*/, /"[^"\n]*"|\$\{[^}\n]*\}/, /(?<=[=:]\s?)\d[\d.]*\b/, /\btrue\b|\bfalse\b/, /^[ \t]*[\w.\[\]-]+(?==|:(?:\s|$))/],
+  sh:   [/(?:^|(?<=\s))#[^\n]*/, /"[^"\n]*"|'[^'\n]*'/, /(?!)/, /(?<=\s)-{1,2}[A-Za-z][\w.\-]*/, /^[ \t]*(?:FROM|WORKDIR|COPY|USER|EXPOSE|ENTRYPOINT|curl|java|\.\/mvnw)\b|(?<=\s)java(?= -)/],
+  sql:  [/--[^\n]*/, /'[^'\n]*'/, /\b\d+\b/, /(?!)/, /\b(?:SELECT|FROM|WHERE|LIMIT|INSERT|INTO|VALUES|UPDATE|SET|DELETE|ON|CONFLICT|DO|NOTHING|BEGIN|COMMIT|FOR|SKIP|LOCKED|ORDER|INDEX|UNIQUE|AND|IN|IS|EXPLAIN|TEXT|TIMESTAMPTZ|CREATE|TABLE|PRIMARY|KEY|NOT|NULL|CHECK|GENERATED|BY|DEFAULT|AS|IDENTITY|BIGINT|VARCHAR|NUMERIC|INTEGER|UUID)\b/],
+  xml:  [/<!--[\s\S]*?-->/, /"[^"\n]*"/, /(?!)/, /(?!)/, /<\/?[\w.\-]+|\/?>/],
+  c:    [/\/\/[^\n]*|\/\*[\s\S]*?\*\//, /"(?:[^"\\\n]|\\.)*"|<\w[\w\/]*\.h>/, /\b\d+\b/, /^#\w+/, /\b(?:int|char|void|return|if|else|for|while|struct|sizeof)\b/],
+  redis: [/(?:^|(?<=\s))#[^\n]*/, /"[^"\n]*"/, /(?<=\s)\d+\b/, /(?!)/, /^[A-Z]{2,}\b/],
+  lua:  [/--[^\n]*/, /'[^'\n]*'/, /\b\d+\b/, /\b(?:KEYS|ARGV)\b/, /\b(?:if|then|else|end|return|local|and|or|not)\b/],
+  txt:  [/(?:^|(?<=\s))\/\/[^\n]*/, /(?!)/, /(?!)/, /(?!)/, /(?!)/],
+  http: [/(?!)/, /"[^"\n]*"/, /\b\d+(?:\.\d+)?\b/, /\b(?:GET|POST|PUT|PATCH|DELETE)\b|HTTP\/1\.1/, /^[A-Z][A-Za-z\-]+(?=: )/],
+};
+const LRE = Object.fromEntries(Object.entries(LANG).map(([k, a]) => [k, new RegExp(a.map(r => `(${r.source})`).join("|"), "gm")]));
+function hl(src, lang) {
+  const re = LRE[lang] || LRE.java; re.lastIndex = 0;
+  let out = "", last = 0, m;
+  while ((m = re.exec(src))) {
+    if (!m[0]) { re.lastIndex++; continue; }
+    out += esc(src.slice(last, m.index)); last = re.lastIndex;
+    out += `<i class="${m[1] ? "c" : m[2] ? "s" : m[3] ? "n" : m[4] ? "t" : "k"}">${esc(m[0])}</i>`;
+  }
+  return out + esc(src.slice(last));
+}
+// ---------- study items (drive the quiz and the flashcards) ----------
+const ITEMS = [], seen = new Set();
+function add(it) { const k = [it.ti, it.kind, it.cue, it.right].join("|"); if (!seen.has(k)) { seen.add(k); ITEMS.push(it); } }
+const QA = [];                                        // rows for the interview page
+T.forEach(t => t.s.forEach((sec, si) => sec.b.forEach(b => {
+  if (b.tb && b.tb.term) b.tb.rows.forEach(r => add({ ti: t.i, kind: b.tb.kind || "term", cue: plain(r[1]), right: plain(r[0]), front: plain(r[0]), back: plain(r[1]), k: b.tb.k || "Which one is this?" }));
+  if (b.terms) b.terms.forEach(([term, def]) => add({ ti: t.i, kind: "term", cue: plain(def), right: plain(term), front: plain(term), back: plain(def), k: "Which term is this?" }));
+  if (b.pat) add({ ti: t.i, kind: "pat", cue: plain(b.pat.use), right: b.pat.t, front: b.pat.t, back: plain(b.pat.use), k: "What would you use?" });
+  if (b.qa) b.qa.forEach(([ask, ans, lv]) => { QA.push({ ti: t.i, ask, ans, lv });
+    add({ ti: t.i, kind: "qa", cue: plain(ask), right: plain(ans), front: plain(ask), back: plain(ans), k: "Interview question" }); });
+})));
+T.forEach(t => (QUIZ[t.id] || []).forEach(([ask, right, ...wrong]) => add({ ti: t.i, kind: "mcq", cue: plain(ask), right: plain(right), wrong: wrong.map(plain), k: "Pick the best answer" })));
+const inTopic = (it, ti) => it.ti === ti;
+const count = ti => ITEMS.filter(it => it.kind !== "mcq" && inTopic(it, ti)).length;
+function qaList(rows, openQ) {
+  const w = el("div", "qas");
+  rows.forEach(([ask, ans, lv], i) => { const d = el("details", "qa", `<summary><span>${md(ask)}</span>${lv ? `<b class="lv">SDE-2</b>` : ""}</summary><p>${md(ans)}</p>`); d.open = i === openQ; w.append(d); });
+  return w;
+}
+
+// ---------- progress ----------
+let done = new Set(store.get("networks-revision-done", []));
+function showProgress() {
+  const n = T.filter(t => done.has(t.id)).length, m = $("#m-rev");
+  m.querySelector("b").textContent = `${n}/${T.length}`; m.querySelector("i").style.setProperty("--w", n / T.length * 100 + "%");
+  $("#best").textContent = "🔥 best " + store.get("networks-revision-best", 0);
+  $$("[data-topic]").forEach(e => e.classList.toggle("done", done.has(e.dataset.topic)));
+  $$(".hero .mark").forEach(b => { const on = done.has(b.dataset.id); b.classList.toggle("is", on); b.textContent = on ? "✓ Revised" : "Mark as revised"; });
+}
+function toggleDone(id, at) {
+  done.has(id) ? done.delete(id) : done.add(id);
+  store.set("networks-revision-done", [...done]); showProgress();
+  if (done.has(id) && at) { const r = at.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2, done.size === T.length ? 60 : 18); }
+}
+function burst(x, y, n = 16) {
+  if (calm) return;
+  for (let i = 0; i < n; i++) {
+    const b = el("i", "bit"); b.style.cssText = `left:${x}px;top:${y}px;background:hsl(${Math.random() * 360} 80% 58%)`;
+    document.body.append(b);
+    const a = Math.random() * Math.PI * 2, d = 50 + Math.random() * 110;
+    b.animate([{ transform: "translate(0,0) rotate(0)", opacity: 1 },
+               { transform: `translate(${Math.cos(a) * d}px, ${Math.sin(a) * d + 60}px) rotate(${Math.random() * 540}deg)`, opacity: 0 }],
+              { duration: 700 + Math.random() * 500, easing: "cubic-bezier(.2,.8,.3,1)" }).onfinish = () => b.remove();
+  }
+}
+
+// ---------- rendering ----------
+function codeFig(src, cap, lang) {
+  const f = el("figure", "code"), c = el("figcaption", "", esc(cap || "Java")), b = el("button", "", "Copy");
+  b.onclick = () => { const ok = () => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1200); };
+    navigator.clipboard ? navigator.clipboard.writeText(src).then(ok, () => b.textContent = "Select & copy") : (b.textContent = "Select & copy"); };
+  c.append(b); f.append(c, el("pre", "hid", hl(src, lang)));
+  return f;
+}
+function table(tb) {
+  const mono = tb.mono || [], wide = tb.hd.length > 1, lab = j => tb.hd.length > 2 && !tb.term && tb.hd[j] ? ` data-l="${esc(tb.hd[j])}"` : "";
+  const w = el("div", "tbl"), t = el("table", wide ? "stack" : "");
+  t.innerHTML = `<thead><tr>${tb.hd.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>` + tb.rows.map(r => "<tr>" + r.map((v, j) =>
+    mono.includes(j) ? `<td${j ? ` class="wide"${lab(j)}` : ""}><code>${esc(v)}</code></td>`
+    : `<td${j ? ` class="wide"${lab(j)}` : ""}>${j && tb.term ? `<span class="hid">${md(v)}</span>` : md(v)}</td>`).join("") + "</tr>").join("") + "</tbody>";
+  w.append(t); return w;
+}
+const flowFig = (steps, cap) => el("figure", "flow", `<ol>${steps.map(x => `<li><span>${md(x)}</span></li>`).join("")}</ol>` + (cap ? `<figcaption>${md(cap)}</figcaption>` : ""));
+const sayFig = b => el("figure", "say" + (b.bad ? " bad" : ""), `<figcaption>${esc(b.cap || (b.bad ? "Weak answer" : "Sample answer"))}</figcaption><blockquote class="hid">${md(b.say)}</blockquote>`);
+function block(b) {
+  if (b.flow) return flowFig(b.flow, b.cap);
+  if (b.say) return sayFig(b);
+  if (b.p) return el("p", "", md(b.p));
+  if (b.note) return el("p", "note", md(b.note));
+  if (b.sub) return el("h4", "", md(b.sub));
+  if (b.ul) return el("ul", "", b.ul.map(x => `<li>${md(x)}</li>`).join(""));
+  if (b.ol) return el("ol", "", b.ol.map(x => `<li>${md(x)}</li>`).join(""));
+  if (b.code) return codeFig(b.code, b.cap, b.l);
+  if (b.qa) return qaList(b.qa, openQ);
+  if (b.tb) return table(b.tb);
+  if (b.terms) return el("dl", "terms", b.terms.map(([k, v]) => `<dt>${md(k)}</dt><dd><span class="hid">${md(v)}</span></dd>`).join(""));
+  if (b.pat) {
+    const p = b.pat, a = el("article", "pat");
+    a.append(el("h4", "", esc(p.t) + (p.for ? `<small>${esc(p.for)}</small>` : "")));
+    if (p.p) a.append(el("p", "", md(p.p)));
+    if (p.use) a.append(el("p", "use", `<b>Use case</b><span class="hid">${md(p.use)}</span>`));
+    if (p.ol) a.append(el("ol", "", p.ol.map(x => `<li>${md(x)}</li>`).join("")));
+    if (p.code) a.append(codeFig(p.code, p.cap, p.l));
+    return a;
+  }
+  return el("div");
+}
+const CREDIT = `<p class="credit">Designed by Priyanshu Chouhan</p><p class="credit" style="margin-top:8px;font-size:12px">This page uses Google Analytics and Microsoft Clarity to see how it is used. <button type="button" data-analytics-choices style="padding:0;border:0;background:none;color:var(--blue);font:inherit;font-weight:650;text-decoration:underline;cursor:pointer">Analytics choices</button></p>`;
+
+function renderSide(cur) {
+  side.innerHTML = `<a href="#" class="plain${cur === "home" ? " on" : ""}"><span class="no">▦</span>All topics</a>
+    <a href="#topic-map" class="plain${cur === "topic-map" ? " on" : ""}"><span class="no">→</span>Topic map</a>
+    <a href="#interview" class="plain${cur === "interview" ? " on" : ""}"><span class="no">Q</span>Interview Q&amp;A</a><hr>` +
+    T.map(t => `${t.g ? `<p class="lbl">${t.g}</p>` : ""}<a href="#${t.id}" class="hue${cur === t.id ? " on" : ""}" style="--h:${t.h}" data-topic="${t.id}">
+      <span class="no">${String(t.i + 1).padStart(2, "0")}</span>${esc(t.t)}<span class="tk">✓</span></a>`).join("");
+  const on = $("a.on", side); if (on && on.scrollIntoView) on.scrollIntoView({ block: "nearest" });
+}
+function renderHome() {
+  const w = el("div", "wrap"); w.style.maxWidth = "1100px";
+  w.append(el("p", "tip", "Pick a topic to revise it, then answer its interview questions out loud before opening them. Tick the circle once the topic sticks. <b>Hide answers</b> blurs every definition and code block so you can test yourself first. Questions tagged <b>SDE-2</b> go deeper: for SDE-1, know the others first. In the code, <b>// →</b> shows what a line prints."),
+    Object.assign(el("a", "btn jump", `${QA.length} interview questions →`), { href: "#interview" }));
+  const g = el("div", "grid");
+  T.forEach(t => {
+    const a = el("a", "tile hue"); a.href = "#" + t.id; a.dataset.topic = t.id; a.style.cssText = `--h:${t.h};--i:${t.i}`;
+    a.innerHTML = `<span class="no">${String(t.i + 1).padStart(2, "0")}</span><span class="t">${esc(t.t)}</span>
+      <span class="gist">${esc(t.gist)}</span><span class="meta">${count(t.i)} cards</span>`;
+    const tk = el("button", "tick", "✓"); tk.title = "Mark as revised"; tk.setAttribute("aria-label", `Mark ${t.t} as revised`);
+    tk.onclick = e => { e.preventDefault(); e.stopPropagation(); toggleDone(t.id, tk); };
+    a.append(tk); g.append(a);
+  });
+  w.append(g); w.insertAdjacentHTML("beforeend", CREDIT);
+  stage.replaceChildren(w); stage.className = ""; stage.scrollTop = 0;
+}
+let spy = null, openQ = -1;
+function renderTopic(t, jump) {
+  const w = el("div", "wrap");
+  w.append(Object.assign(el("a", "back", "← All topics"), { href: "#" }));
+  const hero = el("section", "hero");
+  hero.innerHTML = `<div class="txt"><div class="no">Topic ${String(t.i + 1).padStart(2, "0")} of ${T.length}</div><h2>${esc(t.t)}</h2><p>${esc(t.gist)}</p></div>
+    <div class="acts"><button class="btn mark" data-id="${t.id}"></button>${count(t.i) ? `<button class="btn" data-go="quiz">▶ Quiz</button><button class="btn" data-go="cards">Flashcards</button>` : ""}</div>`;
+  hero.onclick = e => { const b = e.target.closest("button"); if (!b) return;
+    b.dataset.go === "quiz" ? openGame() : b.dataset.go === "cards" ? openCards() : toggleDone(t.id, b); };
+  w.append(hero);
+  const chips = el("div", "chips"); w.append(chips);
+  t.s.forEach((sec, si) => {
+    const s = el("section", "sec"); s.id = "s-" + si;
+    s.append(el("h3", "", `<span>${si + 1}</span>${esc(sec.h)}`));
+    sec.b.forEach(b => s.append(block(b)));
+    w.append(s);
+    const c = el("button", "", esc(sec.h)); c.onclick = () => s.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+    chips.append(c);
+  });
+  const prev = T[t.i - 1], next = T[t.i + 1], nav = el("div", "nav2");
+  nav.innerHTML = (prev ? `<a href="#${prev.id}"><small>← Previous</small>${esc(prev.t)}</a>` : "<span style='flex:1'></span>") +
+                  (next ? `<a class="next" href="#${next.id}"><small>Next →</small>${esc(next.t)}</a>` : `<a class="next" href="#"><small>Done →</small>All topics</a>`);
+  w.append(nav); w.insertAdjacentHTML("beforeend", CREDIT);
+  stage.replaceChildren(w); stage.className = "hue"; stage.style.setProperty("--h", t.h); stage.scrollTop = 0;
+  spy = () => { const top = stage.getBoundingClientRect().top + 70; let on = 0;
+    $$(".sec", w).forEach((s, i) => { if (s.getBoundingClientRect().top <= top) on = i; });
+    if (chips.children[on].classList.contains("on")) return;
+    [...chips.children].forEach((c, i) => c.classList.toggle("on", i === on));
+    chips.scrollLeft = chips.children[on].offsetLeft - 40; };
+  spy();
+  if (jump != null) { const s = $("#s-" + jump, w); if (s) { s.scrollIntoView({ block: "start" }); s.classList.add("flash"); setTimeout(() => s.classList.remove("flash"), 1400); } }
+}
+stage.addEventListener("scroll", () => spy && spy(), { passive: true });
+
+const GUIDES = { dsa: "DSA", sql: "SQL", "spring-boot": "Spring Boot", hld: "HLD", lld: "LLD", java: "Java", os: "Operating Systems", networks: "Networks", dbms: "DBMS", hr: "HR", microservices: "Microservices", testing: "Testing" };
+let only = "all";
+function renderMap() {
+  const w = el("div", "wrap"), n = [0, 0];
+  const secs = MAP.map(([cat, o], i) => {
+    const rows = Object.entries(o).map(([k, v]) => { const [g, id] = k.split("#"), names = v.split("|"); n[id ? 1 : 0] += names.length;
+      const t = id ? null : T.find(x => x.id === g);
+      return { ext: !!id, names, href: id ? `../${g}-quick-revision/#${id}` : "#" + g, to: id ? GUIDES[g] + ": " + TITLES[k] : t.t }; })
+      .filter(x => only === "all" || x.ext === (only === "other"));
+    if (!rows.length) return null;
+    const s = el("section", "sec hue", `<h3><span>${i + 1}</span>${esc(cat)}</h3>`); s.style.setProperty("--h", (212 + i * 47) % 360);
+    s.append(el("dl", "terms map", rows.map(x => `<dt><a href="${x.href}"${x.ext ? ' class="ext"' : ""}>${esc(x.to)}${x.ext ? " ↗" : ""}</a></dt><dd>${x.names.map(esc).join(", ")}</dd>`).join("")));
+    return s;
+  }).filter(Boolean);
+  w.append(el("h2", "view", "Topic map"), el("p", "tip", `${n[0] + n[1]} topics for a computer networks round. <b>${n[0]}</b> are explained in this guide. The other <b>${n[1]}</b> are already in a sister guide, so they are linked and not repeated here.`));
+  const f = el("div", "filter");
+  [["all", "All"], ["here", "In this guide"], ["other", "In other guides"]].forEach(([k, label]) => { const b = el("button", k === only ? "on" : "", label); b.onclick = () => { only = k; renderMap(); }; f.append(b); });
+  w.append(f, ...secs);
+  const keep = stage.dataset.view === "topic-map" ? stage.scrollTop : 0;
+  stage.replaceChildren(w); stage.className = ""; stage.scrollTop = keep;
+}
+let level = "all";
+function renderInterview() {
+  const w = el("div", "wrap");
+  w.append(el("h2", "view", "Interview questions"), el("p", "tip", `${QA.length} questions. Say your answer out loud first, then tap to compare.`));
+  const lv = { all: x => true, one: x => !x.lv, two: x => x.lv }, f = el("div", "filter");
+  [["all", "All"], ["one", "SDE-1"], ["two", "SDE-2"]].forEach(([k, label]) => { const b = el("button", k === level ? "on" : "", `${label} ${QA.filter(lv[k]).length}`); b.onclick = () => { level = k; renderInterview(); }; f.append(b); });
+  w.append(f);
+  T.forEach(t => {
+    const rows = QA.filter(x => x.ti === t.i && lv[level](x)); if (!rows.length) return;
+    const s = el("section", "sec hue", `<h3><span>${t.i + 1}</span><a href="#${t.id}">${esc(t.t)}</a></h3>`); s.style.setProperty("--h", t.h);
+    s.append(qaList(rows.map(x => [x.ask, x.ans, x.lv]))); w.append(s);
+  });
+  stage.replaceChildren(w); stage.className = ""; stage.scrollTop = 0;
+}
+
+// ---------- search ----------
+const INDEX = [];
+T.forEach(t => t.s.forEach((sec, si) => {
+  const put = (s, qi) => INDEX.push({ ti: t.i, si, qi, text: plain(s) });
+  put(sec.h);
+  sec.b.forEach(b => {
+    if (b.p) put(b.p); if (b.note) put(b.note); if (b.say) put(b.say); if (b.flow) put(b.flow.join(" → ")); if (b.sub) put(b.sub);
+    (b.ul || b.ol || []).forEach(x => put(x));
+    if (b.terms) b.terms.forEach(([k, v]) => put(k + ": " + v));
+    if (b.tb) b.tb.rows.forEach(r => put(r.join("  ·  ")));
+    if (b.pat) { put(b.pat.t + (b.pat.for ? " (" + b.pat.for + ")" : "") + (b.pat.p ? ": " + b.pat.p : "")); if (b.pat.use) put("Use case: " + b.pat.use); (b.pat.ol || []).forEach(x => put(x)); }
+    if (b.qa) b.qa.forEach(([k, v], i) => put(k + " " + v, i));
+  });
+}));
+function renderSearch(term) {
+  const w = el("div", "wrap"), low = term.toLowerCase();
+  const hits = INDEX.filter(x => x.text.toLowerCase().includes(low));
+  w.append(el("h2", "view", `${hits.length} match${hits.length === 1 ? "" : "es"}`),
+           el("p", "tip", hits.length ? "Tap a result to jump to that section." : "Nothing matches that search. Try a shorter word."));
+  hits.slice(0, 80).forEach(x => {
+    const t = T[x.ti], i = x.text.toLowerCase().indexOf(low), from = Math.max(0, i - 60);
+    const snip = (from ? "…" : "") + esc(x.text.slice(from, i)) + "<mark>" + esc(x.text.slice(i, i + term.length)) + "</mark>" + esc(x.text.slice(i + term.length, i + term.length + 120));
+    const b = el("button", "hit hue", `<small>${esc(t.t)} · ${esc(t.s[x.si].h)}</small>${snip}`); b.style.setProperty("--h", t.h);
+    b.onclick = () => { q.value = ""; pending = x.si; openQ = x.qi ?? -1; location.hash === "#" + t.id ? route() : (location.hash = t.id); };
+    w.append(b);
+  });
+  if (hits.length > 80) w.append(el("p", "tip", `Showing the first 80 of ${hits.length}.`));
+  stage.replaceChildren(w); stage.className = ""; stage.scrollTop = 0;
+}
+
+// ---------- routing ----------
+let pending = null, current = null;
+const VIEWS = { "topic-map": renderMap, interview: renderInterview };
+function route() {
+  const id = decodeURIComponent(location.hash.slice(1)), t = T.find(x => x.id === id), term = q.value.trim();
+  spy = null;
+  const view = term ? "search" : t ? t.id : VIEWS[id] ? id : "home";
+  if (view === "search") renderSearch(term); else if (t) renderTopic(t, pending); else (VIEWS[view] || renderHome)();
+  stage.dataset.view = view; pending = null; openQ = -1; current = t || null;
+  renderSide(term ? "" : view); showProgress();
+  $("#t-home").classList.toggle("on", view !== "topic-map"); $("#t-bigo").classList.toggle("on", view === "topic-map");
+  $("#bigo").classList.toggle("on", view === "topic-map"); $("#iq").classList.toggle("on", view === "interview");
+  if (t) store.set("networks-revision-last", t.id);
+}
+addEventListener("hashchange", route);
+q.addEventListener("input", route);
+$("#brand").onclick = () => { q.value = ""; location.hash ? (location.hash = "") : route(); };
+[["#bigo", "topic-map"], ["#iq", "interview"]].forEach(([b, v]) => $(b).onclick = () => { q.value = ""; location.hash = location.hash === "#" + v ? "" : v; });
+
+// ---------- hide answers ----------
+function setRecall(on) {
+  document.body.classList.toggle("recall", on);
+  $$(".hid.shown").forEach(e => e.classList.remove("shown"));
+  $("#recall").classList.toggle("on", on); $("#recall").textContent = on ? "Show answers" : "Hide answers";
+  const t = $("#t-hide"); t.classList.toggle("on", on); t.setAttribute("aria-pressed", on); t.querySelector("span").textContent = on ? "Show" : "Hide";
+}
+$("#recall").onclick = () => setRecall(!document.body.classList.contains("recall"));
+stage.addEventListener("click", e => { if (!document.body.classList.contains("recall")) return;
+  const h = e.target.closest(".hid:not(.shown)"); if (h) h.classList.add("shown"); });
+
+// ---------- theme ----------
+root.dataset.theme = store.get("networks-revision-theme", null) || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+$("#theme").onclick = () => { root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark"; store.set("networks-revision-theme", root.dataset.theme); };
+
+// ---------- quiz ----------
+const game = $("#game"), gBody = $("#g-body"), gTopic = $("#g-topic"), cards = $("#cards"), cBody = $("#c-body"), cTopic = $("#c-topic");
+const topicOpts = `<option value="-1">All topics</option>` + T.filter(t => count(t.i)).map(t => `<option value="${t.i}">${String(t.i + 1).padStart(2, "0")} · ${esc(t.t)}</option>`).join("");
+gTopic.innerHTML = cTopic.innerHTML = topicOpts;
+cTopic.insertAdjacentHTML("afterbegin", `<option value="-2">Interview questions only</option>`);
+const poolFor = sel => ITEMS.filter(it => sel === -2 ? it.kind === "qa" : sel < 0 || inTopic(it, sel));
+const ROUND = 10;
+let G = null;
+function startGame() {
+  const pool = shuffle(poolFor(+gTopic.value).filter(it => it.kind !== "qa"));
+  G = { list: pool.slice(0, Math.min(ROUND, pool.length)), i: 0, score: 0, streak: 0, locked: false };
+  ask();
+}
+function options(it) {
+  if (it.wrong) return shuffle([it.right, ...it.wrong]);
+  const same = k => k.toLowerCase() === it.right.toLowerCase();
+  const uniq = list => [...new Set(list.map(x => x.right))].filter(k => !same(k));
+  let near = uniq(ITEMS.filter(x => x.kind === it.kind && x.ti === it.ti));
+  const far = uniq(ITEMS.filter(x => x.kind === it.kind)).filter(k => !near.includes(k));
+  const wrong = [...new Set([...shuffle(near), ...shuffle(far), ...shuffle(uniq(ITEMS.filter(x => x.ti === it.ti && x.kind !== "qa")))])].slice(0, 3);
+  return shuffle([it.right, ...wrong]);
+}
+function ask() {
+  const it = G.list[G.i]; G.locked = false;
+  $("#g-score").textContent = `${G.score}/${G.list.length}`; $("#g-streak").textContent = "🔥 " + G.streak;
+  $("#g-bar").style.setProperty("--w", G.i / G.list.length * 100 + "%");
+  gBody.innerHTML = `<p class="g-kicker">${esc(it.k)} · ${esc(T[it.ti].t)}</p><p class="g-cue${it.cue.length > 70 ? " long" : ""}">${esc(it.cue)}</p><div class="g-opts"></div><div class="g-foot"><p></p></div>`;
+  options(it).forEach((o, i) => { const b = el("button", "", `<kbd>${i + 1}</kbd><span class="q-${it.kind}">${esc(o)}</span>`); b.style.setProperty("--i", i);
+    b.onclick = () => answer(b, o, it); $(".g-opts", gBody).append(b); });
+}
+function answer(btn, o, it) {
+  if (G.locked) return; G.locked = true;
+  const ok = o === it.right; $$(".g-opts button", gBody).forEach(b => { b.disabled = true; if (b.querySelector("span").textContent === it.right) b.classList.add("right"); });
+  if (ok) { G.score++; G.streak++; const r = btn.getBoundingClientRect(); burst(r.left + 40, r.top + r.height / 2, 10);
+            if (G.streak > store.get("networks-revision-best", 0)) { store.set("networks-revision-best", G.streak); showProgress(); } }
+  else { btn.classList.add("wrong"); G.streak = 0; }
+  $("#g-score").textContent = `${G.score}/${G.list.length}`; $("#g-streak").textContent = "🔥 " + G.streak;
+  const foot = $(".g-foot", gBody); foot.querySelector("p").innerHTML = ok ? "<b>Correct.</b>" : `The answer is <b>${esc(it.right)}</b>.`;
+  const next = el("button", "btn primary", G.i + 1 < G.list.length ? "Next →" : "See result"); next.onclick = step; foot.append(next); next.focus();
+}
+function step() { ++G.i < G.list.length ? ask() : finish(); }
+function finish() {
+  $("#g-bar").style.setProperty("--w", "100%");
+  const pct = G.score / G.list.length, msg = pct === 1 ? "Perfect round." : pct >= .8 ? "Strong recall." : pct >= .5 ? "Getting there. Revise and retry." : "Read the topic once more, then retry.";
+  gBody.innerHTML = `<div class="g-end"><p class="g-kicker">Round complete</p><div class="big">${G.score}/${G.list.length}</div><p>${msg}</p><button class="btn primary">Play again</button></div>`;
+  $("button", gBody).onclick = startGame;
+  if (pct >= .8) { const r = game.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + 120, 40); }
+}
+function openGame() { gTopic.value = current && count(current.i) ? current.i : -1; startGame(); game.showModal(); }
+gTopic.onchange = startGame;
+$("#play").onclick = openGame; $("#g-close").onclick = () => game.close();
+
+// ---------- flashcards ----------
+let C = null;
+function startCards() {
+  const list = shuffle(poolFor(+cTopic.value).filter(it => it.kind !== "mcq"));
+  C = { queue: list, total: list.length, known: 0, busy: false }; showCard();
+}
+function showCard() {
+  $("#c-count").textContent = `${C.known}/${C.total}`; $("#c-bar").style.setProperty("--w", C.total ? C.known / C.total * 100 + "%" : "0%");
+  const it = C.queue[0];
+  if (!it) { cBody.innerHTML = `<div class="g-end"><p class="g-kicker">Deck complete</p><div class="big">${C.known}/${C.total}</div><p>Every card sorted into “got it”.</p><button class="btn primary">Go again</button></div>`;
+             $("button", cBody).onclick = startCards; const r = cards.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + 120, 30); return; }
+  const kick = it.kind === "qa" ? it.k : it.kind === "pat" ? "When do you use it?" : "Define";
+  cBody.innerHTML = `<button class="fc" aria-label="Flip card"><div class="fc-in">
+      <div class="fc-face"><small>${esc(kick)} · ${esc(T[it.ti].t)}</small><b class="${it.front.length > 70 ? "long" : ""}">${esc(it.front)}</b><small>tap to flip</small></div>
+      <div class="fc-face rear"><small>Answer</small><b class="q-${it.kind}${it.back.length > 40 ? " long" : ""}">${esc(it.back)}</b><small>${esc(it.front)}</small></div></div></button>
+    <div class="fc-acts"><button class="btn again">← Again</button><button class="btn got">Got it →</button></div>
+    <p class="fc-tip">Tap the card to flip. Swipe right if you knew it, left to see it again.</p>`;
+  const fc = $(".fc", cBody); let sx = null, dx = 0;
+  $(".again", cBody).onclick = () => rate(false); $(".got", cBody).onclick = () => rate(true);
+  fc.onpointerdown = e => { sx = e.clientX; dx = 0; fc.setPointerCapture && fc.setPointerCapture(e.pointerId); };
+  fc.onpointermove = e => { if (sx == null) return; dx = e.clientX - sx; fc.style.transform = `translateX(${dx}px) rotate(${dx / 22}deg)`; fc.style.opacity = 1 - Math.min(Math.abs(dx) / 320, .6); };
+  fc.onpointerup = fc.onpointercancel = () => { if (sx == null) return; const d = dx; sx = null; fc.style.transform = ""; fc.style.opacity = "";
+    Math.abs(d) > 70 ? rate(d > 0) : Math.abs(d) <= 8 && flip(); };
+}
+function flip() { const fc = $(".fc", cBody); if (!fc) return; fc.classList.toggle("flip"); fc.classList.remove("turn"); void fc.offsetWidth; fc.classList.add("turn"); }
+function rate(knew) {
+  if (C.busy || !C.queue.length) return; C.busy = true;
+  const it = C.queue.shift(); knew ? C.known++ : C.queue.push(it);
+  const fc = $(".fc", cBody); fc.style.transition = "transform .22s, opacity .22s"; fc.style.transform = `translateX(${knew ? 260 : -260}px) rotate(${knew ? 12 : -12}deg)`; fc.style.opacity = 0;
+  setTimeout(() => { C.busy = false; showCard(); }, calm ? 0 : 230);
+}
+function openCards() { cTopic.value = current && count(current.i) ? current.i : -1; startCards(); cards.showModal(); }
+cTopic.onchange = startCards;
+$("#flash").onclick = openCards; $("#c-close").onclick = () => cards.close();
+
+// ---------- bottom tabs (phones) ----------
+$("#t-home").onclick = () => $("#brand").click();
+$("#t-bigo").onclick = () => { q.value = ""; location.hash === "#topic-map" ? route() : (location.hash = "topic-map"); };
+$("#t-cards").onclick = openCards; $("#t-quiz").onclick = openGame; $("#t-hide").onclick = () => $("#recall").click();
+
+// ---------- keys ----------
+addEventListener("keydown", e => {
+  const typing = /INPUT|SELECT|TEXTAREA/.test(e.target.tagName);
+  if (game.open) { if (!typing && /^[1-4]$/.test(e.key)) { const b = $$(".g-opts button", gBody)[e.key - 1]; if (b && !b.disabled) b.click(); } return; }
+  if (cards.open) { if (typing) return;
+    if (e.key === "ArrowRight") rate(true); else if (e.key === "ArrowLeft") rate(false); else if (e.key === " " || e.key === "Enter") { e.preventDefault(); flip(); } return; }
+  if (e.key === "/" && !typing) { e.preventDefault(); q.focus(); }
+  else if (e.key === "Escape" && e.target === q) { q.value = ""; route(); q.blur(); }
+  else if (!typing && current && (e.key === "ArrowRight" || e.key === "ArrowLeft")) { const n = T[current.i + (e.key === "ArrowRight" ? 1 : -1)]; if (n) location.hash = n.id; }
+});
+route();
+</script>
+</body>
+</html>

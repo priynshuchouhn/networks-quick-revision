@@ -1,0 +1,38 @@
+# Computer Networks Quick Revision
+
+> Interactive computer networks revision for SDE-1 to SDE-2: 14 topics on OSI layers, IP and routing, TCP, DNS, HTTPS, HTTP and debugging, 93 interview questions, flashcards and quizzes.
+
+- URL: https://priynshuchouhn.github.io/networks-quick-revision/
+- Author: Priyanshu Chouhan
+- Free to use, no sign-up. Progress is saved in the visitor's browser.
+
+## Topics
+
+- [OSI & TCP/IP Layers](https://priynshuchouhn.github.io/networks-quick-revision/#layers): Seven layers in books, four in practice, and what each one adds.
+- [Frames, MAC & Error Checks](https://priynshuchouhn.github.io/networks-quick-revision/#datalink): How a switch learns, who may send, and how broken bits are found.
+- [IP, Subnets, NAT & DHCP](https://priynshuchouhn.github.io/networks-quick-revision/#ip): Addresses, how to do subnet sums, and how your laptop gets online.
+- [Routing: Finding the Way](https://priynshuchouhn.github.io/networks-quick-revision/#routing): Longest prefix, distance vector and link state, and what traceroute does.
+- [TCP in Depth](https://priynshuchouhn.github.io/networks-quick-revision/#tcp): Handshake, closing, flow control and congestion control.
+- [Sliding Window & Lost Packets](https://priynshuchouhn.github.io/networks-quick-revision/#reliable): Stop-and-wait, Go-Back-N and Selective Repeat, with the sums.
+- [Ports, Sockets & Connections](https://priynshuchouhn.github.io/networks-quick-revision/#sockets): What identifies a connection, common ports, and pools.
+- [UDP, QUIC, WebSocket & SSE](https://priynshuchouhn.github.io/networks-quick-revision/#realtime): What to use when a normal request and answer is not enough.
+- [DNS Step by Step](https://priynshuchouhn.github.io/networks-quick-revision/#dns): How a name becomes an address, record types and TTL.
+- [HTTPS & TLS](https://priynshuchouhn.github.io/networks-quick-revision/#https): Symmetric and public keys, certificates, and the handshake.
+- [HTTP, Cookies & Versions](https://priynshuchouhn.github.io/networks-quick-revision/#httpdeep): What a request looks like, how state is kept, and HTTP/1.1 to 3.
+- [What Happens When You Type a URL](https://priynshuchouhn.github.io/networks-quick-revision/#url): The most asked network question, with a short and a long answer.
+- [Network Attacks & Defences](https://priynshuchouhn.github.io/networks-quick-revision/#netsecurity): What attackers do at each layer, and what stops them.
+- [Debug a Network Problem](https://priynshuchouhn.github.io/networks-quick-revision/#netdebug): What each error means, and the order in which to look.
+
+## Related pages
+
+- [Operating Systems Quick Revision](https://priynshuchouhn.github.io/os-quick-revision/): Interactive operating systems revision for SDE-1 to SDE-2.
+- [DBMS Quick Revision](https://priynshuchouhn.github.io/dbms-quick-revision/): Interactive DBMS revision for SDE-1 to SDE-2.
+- [HR & Behavioural Quick Revision](https://priynshuchouhn.github.io/hr-quick-revision/): Interactive HR and behavioural interview prep for SDE-1 to SDE-2.
+- [Microservices, Kafka & Redis Quick Revision](https://priynshuchouhn.github.io/microservices-quick-revision/): Interactive microservices, Kafka and Redis revision for SDE-1 to SDE-2.
+- [Testing Quick Revision](https://priynshuchouhn.github.io/testing-quick-revision/): Interactive software testing revision for SDE-1 to SDE-2.
+- [Java Quick Revision](https://priynshuchouhn.github.io/java-quick-revision/): Java revision guide: collections, threads, JVM.
+- [Spring Boot Quick Revision](https://priynshuchouhn.github.io/spring-boot-quick-revision/): Spring Boot revision guide with annotations.
+- [HLD Quick Revision](https://priynshuchouhn.github.io/hld-quick-revision/): System design revision guide with design problems.
+- [LLD Quick Revision](https://priynshuchouhn.github.io/lld-quick-revision/): Low-level design guide with worked Java designs.
+- [SQL Quick Revision](https://priynshuchouhn.github.io/sql-quick-revision/): SQL revision guide with runnable queries.
+- [DSA Quick Revision](https://priynshuchouhn.github.io/dsa-quick-revision/): Data structures and algorithms revision guide.
